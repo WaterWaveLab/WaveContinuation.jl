@@ -1,0 +1,692 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 234.019656" role="img" aria-label="Left panel, Float32 state and backward errors at a near-singular fold pivot showing complete loss of digits in Doolittle and Crout block elimination and machine-precision recovery in mixed elimination BEM. Right panel, Bratu boundary-value fold branch on 32 and 64 intervals converging at second order to Boyd's continuum limit." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_folds_bratu_bem-figure_1">
+  <g id="tut_folds_bratu_bem-patch_1">
+   <path d="M 0 234.019656  L 439.67952 234.019656  L 439.67952 0  L 0 0  L 0 234.019656  z " fill="none" />
+  </g>
+  <g id="tut_folds_bratu_bem-axes_1">
+   <g id="tut_folds_bratu_bem-patch_2">
+    <path d="M 44.326328 157.766245  L 224.10702 157.766245  L 224.10702 17.7  L 44.326328 17.7  L 44.326328 157.766245  z " fill="none" />
+   </g>
+   <g id="tut_folds_bratu_bem-matplotlib.axis_1">
+    <g id="tut_folds_bratu_bem-xtick_1">
+     <g id="tut_folds_bratu_bem-line2d_1">
+      <defs>
+       <path id="tut_folds_bratu_bem-m3d8429c271" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="73.232722" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_1">
+      <g transform="translate(64.464518 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-44" d="M 1222 538  L 1222 3610  C 1222 3834 1446 3923 1760 3923  C 3142 3923 3597 2803 3597 1818  C 3597 525 2822 205 1920 205  C 1293 205 1222 333 1222 538  z M 947 4128  C 717 4128 378 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1190 0 1459 -13 2118 -13  C 3021 -13 4211 397 4211 1971  C 4211 3162 3232 4141 2003 4141  C 1549 4141 1197 4128 947 4128  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-45" transform="translate(58.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-44" transform="translate(114.499985 0)" />
+      </g>
+      <g transform="translate(53.36362 181.077385) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-44" transform="translate(29.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(99.899979 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(150.299973 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(200.699966 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(227.09996 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(254.199951 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(285.799942 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(317.399933 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(343.799927 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(388.499924 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-xtick_2">
+     <g id="tut_folds_bratu_bem-line2d_2">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="134.216674" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_2">
+      <g transform="translate(125.709721 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-45" transform="translate(58.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-43" transform="translate(114.499985 0)" />
+      </g>
+      <g transform="translate(120.133666 181.077385) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-43" transform="translate(29.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(94.399979 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(131.599976 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(181.999969 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(235.09996 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(266.699951 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-xtick_3">
+     <g id="tut_folds_bratu_bem-line2d_3">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="195.200627" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_3">
+      <g transform="translate(185.77633 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-45" transform="translate(58.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-4d" transform="translate(114.499985 0)" />
+      </g>
+      <g transform="translate(180.243322 181.077385) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-4d" transform="translate(29.799988 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(113.699982 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-78" transform="translate(140.799973 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(189.799957 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(234.499954 0)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(285.099945 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-matplotlib.axis_2">
+    <g id="tut_folds_bratu_bem-ytick_1">
+     <g id="tut_folds_bratu_bem-line2d_4">
+      <defs>
+       <path id="tut_folds_bratu_bem-m99c424ef64" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_4">
+      <g transform="translate(18.826328 161.081596) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="tut_folds_bratu_bem-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_2">
+     <g id="tut_folds_bratu_bem-line2d_5">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="132.0733" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_5">
+      <g transform="translate(21.961328 135.388651) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-38" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_3">
+     <g id="tut_folds_bratu_bem-line2d_6">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="106.380355" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_6">
+      <g transform="translate(21.961328 109.695706) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-36" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_4">
+     <g id="tut_folds_bratu_bem-line2d_7">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="80.68741" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_7">
+      <g transform="translate(21.961328 84.002762) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-34" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_5">
+     <g id="tut_folds_bratu_bem-line2d_8">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="54.994465" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_8">
+      <g transform="translate(21.961328 58.309817) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_bratu_bem-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_6">
+     <g id="tut_folds_bratu_bem-line2d_9">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="44.326328" y="29.301521" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_9">
+      <g transform="translate(25.571328 32.616872) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-text_10">
+     <g transform="translate(12.368672 121.575935) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-45" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(55.699997 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(92.899994 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(130.099991 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(180.499985 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(217.699982 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(242.699966 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6e" transform="translate(269.799957 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(323.999954 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-46" transform="translate(348.999939 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(397.499924 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(423.899918 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(474.299911 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(519.999908 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(551.599899 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(598.099884 0)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-patch_3">
+    <path d="M 52.498178 12875.773912  L 73.232722 12875.773912  L 73.232722 29.301521  L 52.498178 29.301521  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#8e2a3f" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_4">
+    <path d="M 113.48213 12875.773912  L 134.216674 12875.773912  L 134.216674 29.301521  L 113.48213 29.301521  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#8e2a3f" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_5">
+    <path d="M 174.466083 12875.773912  L 195.200627 12875.773912  L 195.200627 132.0733  L 174.466083 132.0733  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#8e2a3f" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_6">
+    <path d="M 73.232722 12875.773912  L 93.967265 12875.773912  L 93.967265 35.431404  L 73.232722 35.431404  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#17365d" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_7">
+    <path d="M 134.216674 12875.773912  L 154.951218 12875.773912  L 154.951218 35.431404  L 134.216674 35.431404  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#17365d" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_8">
+    <path d="M 195.200627 12875.773912  L 215.93517 12875.773912  L 215.93517 132.112491  L 195.200627 132.112491  z " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="#17365d" opacity="0.85" />
+   </g>
+   <g id="tut_folds_bratu_bem-line2d_10">
+    <path d="M 44.326328 119.226827  L 224.10702 119.226827  " clip-path="url(#tut_folds_bratu_bem-pe431888f43)" fill="none" stroke-dasharray="0.9,1.485" stroke-dashoffset="0" stroke="#5c6670" stroke-width="0.9" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_9">
+    <path d="M 44.326328 157.766245  L 44.326328 17.7  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_10">
+    <path d="M 44.326328 157.766245  L 224.10702 157.766245  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_bratu_bem-text_11">
+    <g transform="translate(44.326328 11.7) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_folds_bratu_bem-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineOI-3b5" d="M 1568 1344  C 1619 1344 1818 1306 1869 1306  C 2054 1306 2074 1427 2074 1472  C 2074 1530 2022 1562 1933 1562  C 1894 1562 1626 1530 1619 1530  C 1414 1530 1248 1600 1248 1862  C 1248 2285 1536 2643 1862 2643  C 2278 2643 2067 2131 2368 2131  C 2522 2131 2643 2278 2643 2426  C 2643 2637 2362 2829 1939 2829  C 1216 2829 832 2278 832 1882  C 832 1677 947 1549 1152 1453  C 582 1261 410 870 410 531  C 410 237 576 -77 1229 -77  C 1600 -77 1965 109 2208 307  L 2144 429  C 1869 256 1613 141 1338 141  C 1043 141 883 333 883 595  C 883 890 1088 1344 1568 1344  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(0 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(29.799988 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(75.499985 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(105.299973 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(130.299957 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-46" transform="translate(155.299942 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(203.799927 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(254.199921 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(280.599915 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(331.199905 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-70" transform="translate(356.19989 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(408.099884 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-76" transform="translate(435.199875 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(484.899872 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(535.299866 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(566.899857 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-3b5" transform="translate(591.899841 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-3d" transform="translate(644.459833 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(715.119815 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(762.388159 31.234375) scale(0.7)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(800.888148 31.234375) scale(0.7)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-35" transform="translate(833.438138 31.234375) scale(0.7)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(868.18344 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(893.183424 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-46" transform="translate(922.983412 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(971.483397 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(997.883391 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(1048.283385 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(1093.983382 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(1125.583372 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(1172.083357 0.5)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(1218.583342 0.5)" />
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-legend_1">
+    <g id="tut_folds_bratu_bem-patch_11">
+     <path d="M 71.082643 205.811468  L 89.322643 205.811468  L 89.322643 200.491468  L 71.082643 200.491468  z " fill="#8e2a3f" opacity="0.85" />
+    </g>
+    <g id="tut_folds_bratu_bem-text_12">
+     <g transform="translate(93.882643 205.811468) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineO-7c" d="M 800 -1485  L 800 4467  L 518 4467  L 518 -1485  L 800 -1485  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-302" d="M -787 4550  C -858 4570 -928 4563 -992 4550  C -1178 4256 -1472 3910 -1702 3654  C -1664 3597 -1619 3558 -1562 3546  C -1312 3686 -1101 3872 -896 4077  C -704 3878 -480 3699 -237 3546  C -179 3552 -122 3610 -90 3654  C -320 3910 -602 4250 -787 4550  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-7c" transform="translate(0 0.59375)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-302" transform="translate(63.968731 1.59375)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-78" transform="translate(20.499985 0.59375)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(68.768329 -12.578125) scale(0.7)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(119.173628 0.59375)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-78" transform="translate(189.833611 0.59375)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(237.333595 -12.578125) scale(0.7)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-7c" transform="translate(272.078897 0.59375)" />
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-patch_12">
+     <path d="M 126.030643 205.811468  L 144.270643 205.811468  L 144.270643 200.491468  L 126.030643 200.491468  z " fill="#17365d" opacity="0.85" />
+    </g>
+    <g id="tut_folds_bratu_bem-text_13">
+     <g transform="translate(148.830643 205.811468) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-6b" d="M 550 781  C 550 250 480 224 122 198  C 83 160 83 26 122 -13  C 333 -6 550 0 806 0  C 1030 0 1242 -6 1389 -13  C 1427 26 1427 160 1389 198  C 1126 224 1056 250 1056 781  L 1056 1331  C 1178 1331 1267 1318 1331 1299  C 1402 1254 1459 1197 1536 1094  L 2003 467  C 2189 211 2259 90 2272 19  C 2272 0 2278 -13 2298 -13  C 2426 -6 2566 0 2694 0  C 2893 0 3091 -6 3219 -13  C 3258 26 3258 160 3219 198  C 3002 224 2835 250 2669 467  L 1824 1530  C 1798 1555 1779 1587 1779 1619  C 1779 1645 1779 1658 1805 1683  L 2368 2266  C 2560 2470 2784 2522 3040 2547  C 3078 2586 3078 2720 3040 2758  C 2893 2752 2714 2746 2483 2746  C 2240 2746 2003 2752 1856 2758  C 1818 2720 1818 2586 1856 2547  C 2214 2522 2061 2291 2003 2221  C 1856 2035 1651 1818 1491 1696  C 1344 1587 1171 1510 1056 1498  L 1056 3731  C 1056 4147 1082 4403 1082 4403  C 1082 4448 1056 4467 998 4467  C 838 4403 358 4314 102 4294  C 90 4243 102 4141 141 4102  C 474 4083 550 4115 550 3578  L 550 781  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(58.799988 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-63" transform="translate(104.499985 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6b" transform="translate(147.299973 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-77" transform="translate(198.499969 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(273.199951 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(318.899948 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(356.099945 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(406.699936 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(431.699921 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(476.399918 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(513.599915 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(550.799911 0)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(601.199905 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="tut_folds_bratu_bem-axes_2">
+   <g id="tut_folds_bratu_bem-patch_13">
+    <path d="M 254.858828 157.766245  L 434.63952 157.766245  L 434.63952 17.7  L 254.858828 17.7  L 254.858828 157.766245  z " fill="none" />
+   </g>
+   <g id="tut_folds_bratu_bem-matplotlib.axis_3">
+    <g id="tut_folds_bratu_bem-xtick_4">
+     <g id="tut_folds_bratu_bem-line2d_11">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="259.297858" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_14">
+      <g transform="translate(257.065358 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-xtick_5">
+     <g id="tut_folds_bratu_bem-line2d_12">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="303.688152" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_15">
+      <g transform="translate(301.455652 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-xtick_6">
+     <g id="tut_folds_bratu_bem-line2d_13">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="348.078446" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_16">
+      <g transform="translate(345.845946 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-xtick_7">
+     <g id="tut_folds_bratu_bem-line2d_14">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m3d8429c271" x="392.46874" y="157.766245" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_17">
+      <g transform="translate(390.23624 170.896948) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-text_18">
+     <g transform="translate(317.239174 184.449213) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineOI-3bb" d="M 3194 384  L 3085 493  C 2918 326 2829 314 2701 314  C 2515 314 2496 531 2451 1370  L 2342 3642  C 2310 4397 1990 4467 1818 4467  C 1581 4467 1344 4269 1133 4026  L 1210 3917  C 1350 4013 1517 4077 1670 4077  C 1837 4077 2035 3942 2080 3059  L 2093 2784  L 134 0  L 262 -77  C 403 -26 563 -6 730 0  L 2112 2323  L 2189 806  C 2214 211 2291 -77 2592 -77  C 2765 -77 3027 134 3194 384  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(58.799988 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(95.999985 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(141.699982 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(173.299973 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(226.399963 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(251.399948 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(277.799942 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(328.199936 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(373.899933 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(424.499924 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(449.499908 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-3bb" transform="translate(474.499893 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-matplotlib.axis_4">
+    <g id="tut_folds_bratu_bem-ytick_7">
+     <g id="tut_folds_bratu_bem-line2d_15">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="254.858828" y="154.653661" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_19">
+      <g transform="translate(243.893828 157.969013) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_8">
+     <g id="tut_folds_bratu_bem-line2d_16">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="254.858828" y="123.527829" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_20">
+      <g transform="translate(243.893828 126.843181) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_9">
+     <g id="tut_folds_bratu_bem-line2d_17">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="254.858828" y="92.401997" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_21">
+      <g transform="translate(243.893828 95.717349) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_10">
+     <g id="tut_folds_bratu_bem-line2d_18">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="254.858828" y="61.276165" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_22">
+      <g transform="translate(243.893828 64.591517) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-ytick_11">
+     <g id="tut_folds_bratu_bem-line2d_19">
+      <g>
+       <use xlink:href="#tut_folds_bratu_bem-m99c424ef64" x="254.858828" y="30.150333" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_bratu_bem-text_23">
+      <g transform="translate(243.893828 33.465684) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-34" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-text_24">
+     <g transform="translate(237.436172 130.205622) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6e" transform="translate(109.299988 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(163.499985 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(195.099976 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(232.299973 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(276.999969 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-76" transform="translate(301.999954 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(351.699951 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(397.399948 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(423.799942 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-65" transform="translate(476.899933 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(521.59993 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(546.599915 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-75" transform="translate(571.599899 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(623.69989 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(653.499878 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2f" transform="translate(699.999863 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(732.29985 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(778.799835 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-line2d_20">
+    <path d="M 259.297858 154.653661  L 269.11041 153.773073  L 281.70919 152.576924  L 297.77719 150.926693  L 316.238086 148.817685  L 333.93478 146.516663  L 350.646114 143.998001  L 366.088909 141.237606  L 379.920564 138.218448  L 391.768186 134.938501  L 401.296411 131.418181  L 408.300725 127.701334  L 412.775861 123.845854  L 414.91082 119.908491  L 415.019015 115.93332  L 413.455284 111.948418  L 410.558191 107.96832  L 406.623421 103.998274  L 401.897881 100.037974  L 396.583621 96.084174  L 390.844947 92.132322  L 384.815616 88.17751  L 378.604999 84.215002  L 372.303004 80.240509  L 365.983862 76.250318  L 359.709004 72.241338  L 353.529236 68.211098  L 347.486387 64.157715  L 341.614585 60.079856  L 335.941253 55.976676  L 330.487923 51.847767  L 325.270908 47.693093  L 320.301899 43.512931  L 315.588487 39.307816  L 311.134656 35.078484  L 306.941234 30.82582  L 303.006329 26.550819  L 299.325731 22.25454  L 295.893297 17.938077  L 292.701305 13.60253  L 289.740783 9.248984  L 287.001807 4.878492  L 284.473766 0.492059  L 283.684529 -1  " clip-path="url(#tut_folds_bratu_bem-p4d13c1f203)" fill="none" stroke-dasharray="4.81,2.08" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="tut_folds_bratu_bem-line2d_21">
+    <path d="M 259.297858 154.653661  L 268.195148 153.857014  L 279.554564 152.787185  L 293.933808 151.335706  L 310.305523 149.524282  L 325.867778 147.605959  L 340.49508 145.576321  L 354.054728 143.433165  L 366.414736 141.177307  L 377.455019 138.813191  L 387.080408 136.349051  L 395.232714 133.796456  L 401.898484 131.169244  L 407.110132 128.48209  L 410.940362 125.749088  L 413.491989 122.982671  L 414.886206 120.19303  L 415.251875 117.387974  L 414.717266 114.573112  L 413.40454 111.752194  L 411.426608 108.927505  L 408.885753 106.100228  L 405.873418 103.270755  L 402.470665 100.438936  L 398.748987 97.604268  L 394.771257 94.766037  L 390.592687 91.923418  L 388.443483 90.500203  L 385.601663 88.64788  L 382.716013 86.792924  L 379.79679 84.935113  L 376.853408 83.07424  L 374.93138 81.862937  L 372.426577 80.286101  L 372.401115 80.270073  L 372.388385 80.262059  L 372.375654 80.254045  L 372.372471 80.252042  L 372.372407 80.252001  L 372.372323 80.251948  L 372.372295 80.251931  L 372.372268 80.251914  " clip-path="url(#tut_folds_bratu_bem-p4d13c1f203)" fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_bratu_bem-line2d_22">
+    <path d="M 415.277836 157.766245  L 415.277836 17.7  " clip-path="url(#tut_folds_bratu_bem-p4d13c1f203)" fill="none" stroke-dasharray="1.1,1.815" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.1" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_14">
+    <path d="M 254.858828 157.766245  L 254.858828 17.7  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_bratu_bem-patch_15">
+    <path d="M 254.858828 157.766245  L 434.63952 157.766245  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_bratu_bem-text_25">
+    <g transform="translate(254.858828 11.7) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_folds_bratu_bem-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineOI-4f" d="M 2790 3994  C 3482 3994 3949 3533 3949 2624  C 3949 2426 3930 2214 3885 1984  C 3661 838 2989 154 2285 154  C 1658 154 1139 659 1139 1555  C 1139 1722 1158 1901 1197 2093  C 1453 3437 2234 3994 2790 3994  z M 4474 2106  C 4506 2266 4518 2426 4518 2573  C 4518 3571 3846 4211 2912 4211  C 1818 4211 851 3238 608 1984  C 570 1811 557 1651 557 1498  C 557 525 1203 -64 2118 -64  C 3296 -64 4224 826 4474 2106  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineOI-4e" d="M 4397 3565  C 4435 3757 4557 3923 4800 3942  L 4973 3955  C 4986 3955 5024 3974 5030 4006  L 5043 4128  L 5030 4141  C 4742 4134 4512 4128 4365 4128  C 4211 4128 3949 4134 3661 4141  L 3648 4128  L 3629 4006  C 3622 3974 3674 3955 3706 3955  L 3859 3942  C 4064 3923 4128 3802 4128 3661  C 4128 3629 4122 3597 4122 3565  L 3648 1139  C 3622 1018 3610 947 3571 947  C 3520 947 3462 1062 3328 1299  L 1773 4141  L 928 4141  L 909 4128  L 896 4006  C 890 3974 941 3962 986 3955  C 1184 3936 1318 3686 1325 3520  L 749 563  C 710 390 589 205 339 186  L 179 173  C 122 166 90 141 90 115  L 77 0  L 90 -13  C 378 -6 640 0 794 0  C 947 0 1171 -6 1459 -13  L 1472 0  L 1485 122  C 1485 154 1472 166 1446 173  L 1286 186  C 1088 198 1011 314 1011 461  C 1011 493 1011 525 1024 563  L 1459 2810  C 1504 3027 1536 3123 1581 3123  C 1619 3123 1670 3053 1754 2912  L 3347 90  C 3392 -6 3462 -64 3565 -64  C 3648 -64 3706 13 3731 134  L 4397 3565  z " transform="scale(0.015625)" />
+      <path id="tut_folds_bratu_bem-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(0 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-62" transform="translate(29.799988 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(79.099976 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(108.899963 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(133.899948 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-42" transform="translate(158.899933 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-72" transform="translate(217.699921 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(254.899918 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(300.599915 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(332.199905 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(385.299896 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-66" transform="translate(410.299881 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(441.299866 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(491.69986 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(518.099854 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(568.699844 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-61" transform="translate(593.699829 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6e" transform="translate(639.399826 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-64" transform="translate(693.599823 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(744.199814 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-4f" transform="translate(769.199799 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(835.999786 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-4e" transform="translate(865.799774 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2212" transform="translate(938.897005 31.3) scale(0.7)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(977.396994 31.3) scale(0.7)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(1012.142296 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(1041.942284 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6c" transform="translate(1066.942268 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(1093.342262 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6d" transform="translate(1120.442253 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(1199.442238 0.565625)" />
+     <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(1226.542229 0.565625)" />
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-legend_2">
+    <g id="tut_folds_bratu_bem-line2d_23">
+     <path d="M 305.862174 202.693468  L 314.742174 202.693468  L 323.622174 202.693468  " fill="none" stroke-dasharray="4.81,2.08" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    </g>
+    <g id="tut_folds_bratu_bem-text_26">
+     <g transform="translate(328.062174 205.283468) scale(0.074 -0.074)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_bratu_bem-LinLibertineOI-63" d="M 1338 -64  C 1798 -64 2214 262 2522 691  C 2502 755 2438 800 2381 800  C 2131 518 1875 314 1536 314  C 1427 314 1306 339 1216 461  C 1120 582 1056 704 1056 1094  C 1056 2048 1504 2611 1997 2611  C 2086 2611 2266 2579 2266 2368  C 2266 2330 2253 2278 2234 2246  C 2214 2214 2202 2150 2202 2112  C 2202 2010 2266 1907 2374 1907  C 2547 1907 2707 2035 2707 2195  C 2707 2445 2682 2810 1990 2810  C 1734 2810 1318 2637 1056 2355  C 742 2022 531 1523 531 954  C 531 736 570 448 723 243  C 851 58 1075 -64 1338 -64  z " transform="scale(0.015625)" />
+       <path id="tut_folds_bratu_bem-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-4e" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-3d" transform="translate(82.259988 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(152.919971 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(199.419955 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(245.91994 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(270.919925 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-3bb" transform="translate(300.719913 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-63" transform="translate(350.119907 -12.96875) scale(0.7)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-3d" transform="translate(395.205212 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(465.865195 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2e" transform="translate(512.365179 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-35" transform="translate(534.365164 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(580.865149 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-32" transform="translate(627.365134 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-30" transform="translate(673.865118 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(720.365103 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-line2d_24">
+     <path d="M 305.862174 212.195531  L 314.742174 212.195531  L 323.622174 212.195531  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+    </g>
+    <g id="tut_folds_bratu_bem-text_27">
+     <g transform="translate(328.062174 214.785531) scale(0.074 -0.074)" fill="#1c1c1c">
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-4e" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-3d" transform="translate(82.259988 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-36" transform="translate(152.919971 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-34" transform="translate(199.419955 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(245.91994 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-28" transform="translate(270.919925 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-3bb" transform="translate(300.719913 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineOI-63" transform="translate(350.119907 -12.96875) scale(0.7)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-3d" transform="translate(395.205212 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(465.865195 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2e" transform="translate(512.365179 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-35" transform="translate(534.365164 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(580.865149 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(627.365134 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-34" transform="translate(673.865118 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-29" transform="translate(720.365103 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_folds_bratu_bem-line2d_25">
+     <path d="M 305.862174 221.697593  L 314.742174 221.697593  L 323.622174 221.697593  " fill="none" stroke-dasharray="1.1,1.815" stroke-dashoffset="0" stroke="#007f86" stroke-width="1.1" />
+    </g>
+    <g id="tut_folds_bratu_bem-text_28">
+     <g transform="translate(328.062174 224.287593) scale(0.074 -0.074)" fill="#1c1c1c">
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-43" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6f" transform="translate(64.599991 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6e" transform="translate(114.999985 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-74" transform="translate(169.199982 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-69" transform="translate(200.799973 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6e" transform="translate(227.899963 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(282.09996 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-75" transform="translate(335.199951 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-6d" transform="translate(388.299942 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-20" transform="translate(467.299927 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(492.299911 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-2e" transform="translate(538.799896 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-35" transform="translate(560.799881 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-31" transform="translate(607.299866 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-33" transform="translate(653.79985 0.203125)" />
+      <use xlink:href="#tut_folds_bratu_bem-LinLibertineO-38" transform="translate(700.299835 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_bratu_bem-PathCollection_1">
+    <defs>
+     <path id="tut_folds_bratu_bem-mba59abd3a5" d="M 0 3.082207  C 0.817411 3.082207 1.601453 2.757446 2.179449 2.179449  C 2.757446 1.601453 3.082207 0.817411 3.082207 0  C 3.082207 -0.817411 2.757446 -1.601453 2.179449 -2.179449  C 1.601453 -2.757446 0.817411 -3.082207 0 -3.082207  C -0.817411 -3.082207 -1.601453 -2.757446 -2.179449 -2.179449  C -2.757446 -1.601453 -3.082207 -0.817411 -3.082207 0  C -3.082207 0.817411 -2.757446 1.601453 -2.179449 2.179449  C -1.601453 2.757446 -0.817411 3.082207 0 3.082207  z " />
+    </defs>
+    <g clip-path="url(#tut_folds_bratu_bem-p4d13c1f203)">
+     <use xlink:href="#tut_folds_bratu_bem-mba59abd3a5" x="415.251875" y="117.387974" fill="#8e2a3f" stroke="#8e2a3f" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_folds_bratu_bem-pe431888f43">
+   <rect x="44.326328" y="17.7" width="179.780692" height="140.066245" />
+  </clipPath>
+  <clipPath id="tut_folds_bratu_bem-p4d13c1f203">
+   <rect x="254.858828" y="17.7" width="179.780692" height="140.066245" />
+  </clipPath>
+ </defs>
+</svg>

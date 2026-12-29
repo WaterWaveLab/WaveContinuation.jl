@@ -27,6 +27,8 @@ Change the residual to ``u^2+p^2``. At the origin the first derivative still van
 
 [tut_branching-3](@example)
 
+[Left: transcritical crossing showing the primary line, both algebraically switched arms of u = p, and why a purely perpendicular predictor misses the branch. Right: level contours of u² + p² showing the isolated zero with negative projected-Hessian discriminant where branch switching is refused.](@drawing:tut_branching_transcritical)
+
 The defining equations converge at the origin, but there is no real outgoing branch. The negative discriminant explains why [`switch_branch`](@ref) refuses the request. A zero discriminant would leave the decision open at this order.
 
 ## Search away from the primary family
@@ -35,6 +37,8 @@ The next residual is a product. Its first factor gives the line ``u=0.1p``. Its 
 
 [tut_branching-4](@example)
 
+[Left: original and deflated residuals at p = 1 illustrating how the shifted rank-one deflation pole repels Newton from u₁ = 0.1 toward the detached isola roots at 1.5 and 2.5. Right: number of coexisting roots found by plain continuation versus deflated continuation across p.](@drawing:tut_branching_deflation)
+
 Following the line never presents a switching opportunity. Deflated continuation first advances known solutions to a new parameter and then retries the seeds while excluding each solution already found there. This is the two-pass search of [Farrell2016](@cite), Algorithm 2.1, with the operator of [Farrell2015](@cite). The two factors give an independent count of the expected roots.
 
 ## Follow the detached loop through its two turns
@@ -42,5 +46,7 @@ Following the line never presents a switching opportunity. Deflated continuation
 Use `[maximum(br_roots_p1)]` to start pseudo-arclength continuation at the upper root ``u=2.5`` when ``p=1``. The brackets make a one-component state vector. The radius predicts the extreme parameters ``1-1/2`` and ``1+1/2``.
 
 [tut_branching-5](@example)
+
+[Animated global bifurcation discovery: deflated continuation sweeps parameter p to locate the detached circular isola away from the primary line u = 0.1 p, and pseudo-arclength continuation then closes the full loop between folds at p = 0.5 and 1.5.](@animation:tut_branching_anim)
 
 Finding a root supplies a starting point. To check closure, compare the state and orientation on returning to a transverse section after a full circuit. The [pitchfork and detached loop](deflation.md) illustrate the two searches. For measured or computed waves, put the states in the same frame and fix free translations before judging their distance. Continue with [the wave tutorial](tutorial-waves.md).

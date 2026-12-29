@@ -4,6 +4,12 @@
 
 All notable changes to `WaveContinuation.jl` are recorded in this file, following Semantic Versioning and Keep a Changelog conventions.
 
+## [0.1.1] - 2026-12-30
+
+### Added
+
+The four worked tutorials (`tutorial-folds`, `tutorial-anm`, `tutorial-branching`, and `tutorial-waves`) now ship eight new static SVG illustrations (`tut_folds_geometry`, `tut_folds_bratu_bem`, `tut_anm_pade_pole`, `tut_anm_bratu_jet`, `tut_branching_transcritical`, `tut_branching_deflation`, `tut_waves_whitham`, and `tut_waves_bernoulli`) and four synchronized animations (`tut_folds_anim`, `tut_anm_anim`, `tut_branching_anim`, and `tut_waves_anim`) generated directly from `WaveContinuation.jl` runs (`docs/measure_tutorials.jl` and `docs/plots/draw_tutorials.py`), combining looping house-style GIFs on the online pages with four-panel static key-frame SVG montages in the 77-page Typst manual.
+
 ## [0.1.0] - 2026-12-29
 
 The initial release establishes the Layer 0 one-parameter algebraic continuation engine for the WaterWaveLab Julia ecosystem with runtime dependencies limited to `WaterWaveBase` and `LinearAlgebra`.

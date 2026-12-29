@@ -1,0 +1,801 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 237.695028" role="img" aria-label="Left panel, pseudo-arclength tangent step and orthogonal correction plane rounding the quadratic fold of p equals u squared. Right panel, adaptive Moore-Penrose continuation rounding both folds of the cubic S-curve." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_folds_geometry-figure_1">
+  <g id="tut_folds_geometry-patch_1">
+   <path d="M 0 237.695028  L 439.67952 237.695028  L 439.67952 -0  L 0 -0  L 0 237.695028  z " fill="none" />
+  </g>
+  <g id="tut_folds_geometry-axes_1">
+   <g id="tut_folds_geometry-patch_2">
+    <path d="M 41.476328 157.34495  L 212.99202 157.34495  L 212.99202 17.411719  L 41.476328 17.411719  L 41.476328 157.34495  z " fill="none" />
+   </g>
+   <g id="tut_folds_geometry-matplotlib.axis_1">
+    <g id="tut_folds_geometry-xtick_1">
+     <g id="tut_folds_geometry-line2d_1">
+      <defs>
+       <path id="tut_folds_geometry-m3d8429c271" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="59.853009" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_1">
+      <g transform="translate(52.158009 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_geometry-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="tut_folds_geometry-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_2">
+     <g id="tut_folds_geometry-line2d_2">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="90.480812" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_2">
+      <g transform="translate(82.785812 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_geometry-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+        <path id="tut_folds_geometry-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_3">
+     <g id="tut_folds_geometry-line2d_3">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="121.108614" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_3">
+      <g transform="translate(113.413614 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_4">
+     <g id="tut_folds_geometry-line2d_4">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="151.736416" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_4">
+      <g transform="translate(144.041416 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_geometry-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_5">
+     <g id="tut_folds_geometry-line2d_5">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="182.364218" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_5">
+      <g transform="translate(174.669218 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_geometry-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_6">
+     <g id="tut_folds_geometry-line2d_6">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="212.99202" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_6">
+      <g transform="translate(205.29702 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_7">
+     <g transform="translate(111.536674 184.049247) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-4c" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(52.799988 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(103.199982 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(148.899979 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(199.499969 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(224.499954 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-70" transform="translate(249.499939 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-matplotlib.axis_2">
+    <g id="tut_folds_geometry-ytick_1">
+     <g id="tut_folds_geometry-line2d_7">
+      <defs>
+       <path id="tut_folds_geometry-m99c424ef64" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="41.476328" y="146.672077" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_8">
+      <g transform="translate(18.826328 149.987428) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_folds_geometry-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_2">
+     <g id="tut_folds_geometry-line2d_8">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="41.476328" y="117.025205" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_9">
+      <g transform="translate(18.826328 120.340557) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_3">
+     <g id="tut_folds_geometry-line2d_9">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="41.476328" y="87.378334" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_10">
+      <g transform="translate(24.051328 90.693686) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_4">
+     <g id="tut_folds_geometry-line2d_10">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="41.476328" y="57.731463" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_11">
+      <g transform="translate(24.051328 61.046815) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_5">
+     <g id="tut_folds_geometry-line2d_11">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="41.476328" y="28.084592" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_12">
+      <g transform="translate(24.051328 31.399944) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_13">
+     <g transform="translate(12.368672 103.390834) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(125.799973 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(157.399963 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(202.09996 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(227.099945 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(252.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-line2d_12">
+    <path d="M 221.874083 155.566138  L 203.448479 151.571873  L 186.134766 147.577609  L 169.932942 143.583344  L 156.930638 140.159689  L 144.745233 136.736033  L 133.376726 133.312378  L 122.825119 129.888722  L 113.090409 126.465067  L 105.602172 123.612021  L 98.681224 120.758975  L 92.327568 117.905928  L 86.541202 115.052882  L 81.322128 112.199836  L 77.555317 109.917399  L 74.151573 107.634962  L 71.110894 105.352525  L 68.433282 103.070088  L 66.118736 100.787651  L 64.167256 98.505214  L 62.578841 96.222778  L 61.625793 94.51095  L 60.876969 92.799122  L 60.33237 91.087294  L 59.991996 89.375467  L 59.855846 87.663639  L 59.923921 85.951811  L 60.19622 84.239984  L 60.672745 82.528156  L 61.353493 80.816328  L 62.238467 79.104501  L 63.327665 77.392673  L 65.097612 75.110236  L 67.230626 72.827799  L 69.726705 70.545362  L 72.58585 68.262925  L 75.808062 65.980488  L 79.393339 63.698051  L 83.341683 61.415614  L 88.787674 58.562568  L 94.800956 55.709522  L 101.381528 52.856476  L 108.529392 50.00343  L 116.244546 47.150383  L 124.526991 44.297337  L 135.214748 40.873682  L 146.719405 37.450026  L 159.04096 34.026371  L 172.179413 30.602716  L 186.134766 27.17906  L 203.448479 23.184796  L 221.874083 19.190531  L 221.874083 19.190531  " clip-path="url(#tut_folds_geometry-p0270fdec4e)" fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-line2d_13">
+    <path d="M 59.853009 119.989893  L 176.238657 119.989893  " clip-path="url(#tut_folds_geometry-p0270fdec4e)" fill="none" stroke-dasharray="3.7,1.6" stroke-dashoffset="0" stroke="#8e2a3f" />
+   </g>
+   <g id="tut_folds_geometry-patch_3">
+    <path d="M 41.476328 157.34495  L 41.476328 17.411719  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-patch_4">
+    <path d="M 41.476328 157.34495  L 212.99202 157.34495  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-patch_5">
+    <path d="M 140.061827 102.66708  Q 119.415588 110.955788 99.599385 118.911267  " fill="none" stroke="#5c6670" stroke-width="0.8" stroke-linecap="round" />
+    <path d="M 103.165107 119.203884  L 99.599385 118.911267  L 101.972912 116.234259  " fill="none" stroke="#5c6670" stroke-width="0.8" stroke-linecap="round" />
+   </g>
+   <g id="tut_folds_geometry-text_14">
+    <g transform="translate(143.160631 98.051208) scale(0.08 -0.08)" fill="#17365d">
+     <defs>
+      <path id="tut_folds_geometry-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineOI-68" d="M 1120 461  L 1370 1523  C 1773 2048 2189 2426 2419 2426  C 2554 2426 2643 2387 2643 2189  C 2643 2099 2630 1978 2579 1760  L 2336 736  C 2285 531 2227 269 2227 147  C 2227 26 2298 -64 2490 -64  C 2797 -64 3085 154 3379 531  C 3360 589 3322 640 3232 640  C 3066 448 2880 320 2816 320  C 2765 320 2752 352 2752 429  C 2752 486 2784 627 2822 794  L 3066 1811  C 3117 2035 3149 2182 3149 2298  C 3149 2682 2976 2810 2726 2810  C 2394 2810 2054 2675 1472 1990  L 1862 3731  C 1952 4141 2022 4403 2022 4403  C 2022 4448 2003 4467 1946 4467  C 1773 4403 1312 4320 1050 4301  L 1030 4147  C 1030 4128 1037 4115 1062 4115  L 1261 4102  C 1344 4102 1395 4064 1395 3923  C 1395 3853 1376 3738 1350 3603  L 646 461  C 621 333 570 173 570 109  C 570 0 627 -64 832 -64  C 1075 -64 1069 218 1120 461  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-2c" d="M 666 608  C 467 608 326 474 326 294  C 326 90 493 32 608 13  C 730 0 838 -38 838 -186  C 838 -320 608 -614 275 -698  C 275 -762 288 -806 333 -851  C 717 -781 1088 -474 1088 -26  C 1088 358 922 608 666 608  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-28" transform="translate(0 0.565625)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineOI-68" transform="translate(29.799988 0.565625)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(88.910346 31.3) scale(0.7)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-2c" transform="translate(123.655648 0.565625)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(176.975628 0.565625)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineOI-68" transform="translate(247.63561 0.565625)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(299.535604 0.565625)" />
+    </g>
+   </g>
+   <g id="tut_folds_geometry-text_15">
+    <g transform="translate(41.476328 11.411719) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_folds_geometry-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-71" d="M 2061 2355  C 2189 2214 2214 2118 2214 1965  L 2214 493  C 2214 378 2208 346 2125 301  C 1971 224 1798 218 1702 218  C 1331 218 774 486 774 1453  C 774 2118 1043 2592 1555 2592  C 1747 2592 1920 2509 2061 2355  z M 2214 -710  C 2214 -1242 2144 -1267 1754 -1286  C 1715 -1325 1715 -1459 1754 -1498  C 1978 -1491 2214 -1485 2470 -1485  C 2726 -1485 2970 -1491 3181 -1498  C 3219 -1459 3219 -1325 3181 -1286  C 2790 -1267 2720 -1242 2720 -710  L 2720 2669  C 2720 2758 2694 2829 2624 2829  C 2579 2829 2541 2778 2490 2707  C 2406 2592 2381 2573 2304 2618  C 2099 2752 1850 2810 1581 2810  C 800 2810 224 2170 224 1325  C 224 730 627 -64 1549 -64  C 1722 -64 1926 -32 2042 32  C 2189 122 2214 134 2214 0  L 2214 -710  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-28" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-52" transform="translate(155.299942 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(213.999939 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-75" transform="translate(264.399933 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(317.499924 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(371.699921 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-69" transform="translate(422.299911 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(449.399902 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-67" transform="translate(503.599899 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(553.599884 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(578.599869 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(624.299866 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-71" transform="translate(649.29985 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-75" transform="translate(699.599838 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(752.699829 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(798.399826 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-72" transform="translate(848.999817 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(886.199814 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(931.899811 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-69" transform="translate(963.499802 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-63" transform="translate(990.599792 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(1033.39978 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-66" transform="translate(1058.399765 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(1089.39975 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6c" transform="translate(1139.799744 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(1166.199738 0)" />
+    </g>
+   </g>
+   <g id="tut_folds_geometry-patch_6">
+    <path d="M 59.853009 89.380729  Q 59.853009 103.685805 59.853009 116.31383  " fill="none" stroke="#007f86" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M 61.953009 112.11383  L 59.853009 116.31383  L 57.753009 112.11383  z " fill="#007f86" stroke="#007f86" stroke-width="1.5" stroke-linecap="round" />
+   </g>
+   <g id="tut_folds_geometry-PathCollection_1">
+    <defs>
+     <path id="tut_folds_geometry-mcb0d08489b" d="M 0 3.24037  C 0.859356 3.24037 1.683631 2.898944 2.291288 2.291288  C 2.898944 1.683631 3.24037 0.859356 3.24037 0  C 3.24037 -0.859356 2.898944 -1.683631 2.291288 -2.291288  C 1.683631 -2.898944 0.859356 -3.24037 0 -3.24037  C -0.859356 -3.24037 -1.683631 -2.898944 -2.291288 -2.291288  C -2.898944 -1.683631 -3.24037 -0.859356 -3.24037 0  C -3.24037 0.859356 -2.898944 1.683631 -2.291288 2.291288  C -1.683631 2.898944 -0.859356 3.24037 0 3.24037  z " />
+    </defs>
+    <g clip-path="url(#tut_folds_geometry-p0270fdec4e)">
+     <use xlink:href="#tut_folds_geometry-mcb0d08489b" x="59.853009" y="87.378334" fill="#8e2a3f" stroke="#8e2a3f" />
+    </g>
+   </g>
+   <g id="tut_folds_geometry-legend_1">
+    <g id="tut_folds_geometry-line2d_14">
+     <path d="M 85.966174 202.77159  L 95.086174 202.77159  L 104.206174 202.77159  " fill="none" stroke="#17365d" stroke-width="1.45" stroke-linecap="square" />
+    </g>
+    <g id="tut_folds_geometry-text_16">
+     <g transform="translate(108.766174 205.43159) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-50" transform="translate(0 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(54.099991 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-72" transform="translate(99.799988 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(136.999985 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-62" transform="translate(182.699982 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(231.999969 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6c" transform="translate(282.399963 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(308.799957 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(354.499954 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-70" transform="translate(379.499939 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-3d" transform="translate(444.05993 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(514.719913 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(570.405581 31.3) scale(0.7)" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-line2d_15">
+     <path d="M 85.966174 212.57559  L 95.086174 212.57559  L 104.206174 212.57559  " fill="none" stroke-dasharray="3.7,1.6" stroke-dashoffset="0" stroke="#8e2a3f" />
+    </g>
+    <g id="tut_folds_geometry-text_17">
+     <g transform="translate(108.766174 215.23559) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-63" transform="translate(93.199982 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(135.999969 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(181.699966 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(235.899963 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(267.499954 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-70" transform="translate(292.499939 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6c" transform="translate(344.399933 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(370.799927 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(416.499924 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(470.699921 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(515.399918 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(540.399902 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-3d" transform="translate(608.159891 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(678.819873 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-68" transform="translate(733.819858 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-PathCollection_2">
+     <g>
+      <use xlink:href="#tut_folds_geometry-mcb0d08489b" x="95.086174" y="223.57659" fill="#8e2a3f" stroke="#8e2a3f" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_18">
+     <g transform="translate(108.766174 225.57159) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-46" d="M 1811 2067  C 2355 2067 2374 1920 2394 1632  C 2432 1594 2566 1594 2605 1632  C 2598 1792 2592 1971 2592 2195  C 2592 2406 2598 2579 2605 2746  C 2566 2784 2432 2784 2394 2746  C 2374 2394 2355 2310 1811 2310  L 1216 2310  L 1216 3462  C 1216 3808 1293 3872 1574 3872  L 1862 3872  C 2541 3872 2701 3616 2842 3174  C 2918 3174 2989 3187 3040 3206  C 3002 3469 2906 4083 2899 4134  C 2893 4147 2886 4154 2874 4154  C 2758 4128 2733 4128 2573 4128  L 941 4128  C 736 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 339 -6 659 0 947 0  C 1235 0 1549 -6 1773 -13  C 1811 26 1811 160 1773 198  C 1325 218 1216 250 1216 781  L 1216 2067  L 1811 2067  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-2032" d="M 992 4211  C 909 4211 838 4173 813 4102  L 480 3187  C 474 3168 467 3142 467 3123  C 467 3078 506 3040 557 3040  C 582 3040 614 3066 634 3091  L 1222 3872  C 1248 3904 1261 3955 1261 3987  C 1261 4115 1120 4211 992 4211  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-46" transform="translate(0 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(48.499985 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6c" transform="translate(98.899979 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(125.299973 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(175.899963 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-28" transform="translate(200.899948 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(230.699936 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2c" transform="translate(277.199921 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(314.859903 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(361.359888 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2c" transform="translate(391.159875 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(413.15986 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-70" transform="translate(438.159845 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2032" transform="translate(491.371766 30.942188) scale(0.7)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2032" transform="translate(508.801762 30.942188) scale(0.7)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-3d" transform="translate(544.087067 0.207813)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(614.74705 0.207813)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-PathCollection_3">
+    <defs>
+     <path id="tut_folds_geometry-m373dc5fca6" d="M 0 3  C 0.795609 3 1.55874 2.683901 2.12132 2.12132  C 2.683901 1.55874 3 0.795609 3 0  C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132  C 1.55874 -2.683901 0.795609 -3 0 -3  C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132  C -2.683901 -1.55874 -3 -0.795609 -3 0  C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132  C -1.55874 2.683901 -0.795609 3 0 3  z " stroke-width="1.4" />
+    </defs>
+    <g clip-path="url(#tut_folds_geometry-p0270fdec4e)">
+     <use xlink:href="#tut_folds_geometry-m373dc5fca6" x="96.91265" y="119.989893" fill="#ffffff" stroke="#17365d" stroke-width="1.4" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_folds_geometry-axes_2">
+   <g id="tut_folds_geometry-patch_7">
+    <path d="M 263.123828 157.34495  L 434.63952 157.34495  L 434.63952 17.411719  L 263.123828 17.411719  L 263.123828 157.34495  z " fill="none" />
+   </g>
+   <g id="tut_folds_geometry-matplotlib.axis_3">
+    <g id="tut_folds_geometry-xtick_7">
+     <g id="tut_folds_geometry-line2d_16">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="280.275397" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_19">
+      <g transform="translate(272.200397 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_8">
+     <g id="tut_folds_geometry-line2d_17">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="314.578536" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_20">
+      <g transform="translate(306.503536 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_9">
+     <g id="tut_folds_geometry-line2d_18">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="348.881674" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_21">
+      <g transform="translate(343.419174 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_10">
+     <g id="tut_folds_geometry-line2d_19">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="383.184812" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_22">
+      <g transform="translate(377.722312 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-xtick_11">
+     <g id="tut_folds_geometry-line2d_20">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m3d8429c271" x="417.487951" y="157.34495" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_23">
+      <g transform="translate(412.025451 170.475653) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_24">
+     <g transform="translate(333.184174 184.049247) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-4c" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(52.799988 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(103.199982 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(148.899979 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(199.499969 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(224.499954 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-70" transform="translate(249.499939 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-matplotlib.axis_4">
+    <g id="tut_folds_geometry-ytick_6">
+     <g id="tut_folds_geometry-line2d_21">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="263.123828" y="138.078781" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_25">
+      <g transform="translate(240.473828 141.394132) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_7">
+     <g id="tut_folds_geometry-line2d_22">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="263.123828" y="112.728558" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_26">
+      <g transform="translate(240.473828 116.043909) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_8">
+     <g id="tut_folds_geometry-line2d_23">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="263.123828" y="87.378334" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_27">
+      <g transform="translate(245.698828 90.693686) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_9">
+     <g id="tut_folds_geometry-line2d_24">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="263.123828" y="62.028111" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_28">
+      <g transform="translate(245.698828 65.343463) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-ytick_10">
+     <g id="tut_folds_geometry-line2d_25">
+      <g>
+       <use xlink:href="#tut_folds_geometry-m99c424ef64" x="263.123828" y="36.677888" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_folds_geometry-text_29">
+      <g transform="translate(245.698828 39.99324) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-31" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_folds_geometry-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_30">
+     <g transform="translate(234.016172 103.390834) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(125.799973 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(157.399963 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(202.09996 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(227.099945 0.203125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(252.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-line2d_26">
+    <path d="M 272.70298 155.823937  L 288.504512 153.076956  L 300.473549 150.787805  L 311.393087 148.498655  L 321.301012 146.209504  L 330.235212 143.920354  L 338.233577 141.631203  L 345.333994 139.342053  L 351.574351 137.052902  L 355.972854 135.221582  L 359.864566 133.390261  L 363.268885 131.558941  L 366.20521 129.72762  L 368.692941 127.8963  L 370.751475 126.064979  L 372.400211 124.233659  L 373.379503 122.860168  L 374.147379 121.486678  L 374.712024 120.113188  L 375.081621 118.739697  L 375.264353 117.366207  L 375.268405 115.992717  L 375.010006 114.161396  L 374.467901 112.330076  L 373.661488 110.498755  L 372.610167 108.667435  L 371.333335 106.836114  L 369.449726 104.546964  L 367.281955 102.257813  L 364.358884 99.510833  L 360.587764 96.306022  L 355.32817 92.185551  L 345.48271 84.860269  L 338.886499 79.824138  L 334.446312 76.161497  L 331.41958 73.414516  L 328.725656 70.667535  L 326.782183 68.378385  L 325.153181 66.089234  L 324.10186 64.257914  L 323.295447 62.426593  L 322.753342 60.595273  L 322.494943 58.763952  L 322.498995 57.390462  L 322.681728 56.016972  L 323.051324 54.643481  L 323.615969 53.269991  L 324.383845 51.8965  L 325.363137 50.52301  L 326.562029 49.14952  L 328.516294 47.318199  L 330.894907 45.486879  L 333.717265 43.655558  L 337.002767 41.824238  L 340.770813 39.992917  L 345.040799 38.161597  L 349.832126 36.330277  L 355.164192 34.498956  L 362.619241 32.209805  L 370.987394 29.920655  L 380.306538 27.631504  L 390.614561 25.342354  L 401.949352 23.053203  L 414.348799 20.764053  L 425.060369 18.932732  L 425.060369 18.932732  " clip-path="url(#tut_folds_geometry-pa293d7a516)" fill="none" stroke="#c7cdd4" stroke-width="1.8" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-line2d_27">
+    <path d="M 410.421504 21.467754  L 402.440315 22.958622  L 386.58078 26.211755  L 370.27394 30.106271  L 354.359415 34.763625  L 339.312686 40.673604  L 326.899989 48.803171  L 323.004113 54.785788  L 322.475464 58.194522  L 322.862164 61.04976  L 324.013222 64.081527  L 326.197437 67.608634  L 330.056381 72.07101  L 337.069596 78.364202  L 348.989842 87.458271  L 360.903603 96.56414  L 371.108568 106.542013  L 374.282902 111.853996  L 375.286721 116.831446  L 374.700114 120.148122  L 373.392328 122.839937  L 371.338964 125.461653  L 368.247072 128.249559  L 363.538292 131.40217  L 356.100288 135.16513  L 343.69517 139.896308  L 327.806683 144.567328  L 311.510255 148.472869  L 294.992503 151.861525  L 278.33804 154.875795  L 261.591684 157.604752  L 245.972259 159.937119  " clip-path="url(#tut_folds_geometry-pa293d7a516)" fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+    <defs>
+     <path id="tut_folds_geometry-ma17438a77e" d="M 0 1.6  C 0.424325 1.6 0.831328 1.431414 1.131371 1.131371  C 1.431414 0.831328 1.6 0.424325 1.6 0  C 1.6 -0.424325 1.431414 -0.831328 1.131371 -1.131371  C 0.831328 -1.431414 0.424325 -1.6 0 -1.6  C -0.424325 -1.6 -0.831328 -1.431414 -1.131371 -1.131371  C -1.431414 -0.831328 -1.6 -0.424325 -1.6 0  C -1.6 0.424325 -1.431414 0.831328 -1.131371 1.131371  C -0.831328 1.431414 -0.424325 1.6 0 1.6  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#tut_folds_geometry-pa293d7a516)">
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="410.421504" y="21.467754" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="402.440315" y="22.958622" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="386.58078" y="26.211755" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="370.27394" y="30.106271" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="354.359415" y="34.763625" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="339.312686" y="40.673604" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="326.899989" y="48.803171" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="323.004113" y="54.785788" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="322.475464" y="58.194522" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="322.862164" y="61.04976" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="324.013222" y="64.081527" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="326.197437" y="67.608634" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="330.056381" y="72.07101" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="337.069596" y="78.364202" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="348.989842" y="87.458271" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="360.903603" y="96.56414" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="371.108568" y="106.542013" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="374.282902" y="111.853996" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="375.286721" y="116.831446" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="374.700114" y="120.148122" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="373.392328" y="122.839937" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="371.338964" y="125.461653" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="368.247072" y="128.249559" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="363.538292" y="131.40217" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="356.100288" y="135.16513" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="343.69517" y="139.896308" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="327.806683" y="144.567328" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="311.510255" y="148.472869" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="294.992503" y="151.861525" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="278.33804" y="154.875795" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="261.591684" y="157.604752" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     <use xlink:href="#tut_folds_geometry-ma17438a77e" x="245.972259" y="159.937119" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="tut_folds_geometry-patch_8">
+    <path d="M 263.123828 157.34495  L 263.123828 17.411719  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-patch_9">
+    <path d="M 263.123828 157.34495  L 434.63952 157.34495  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_folds_geometry-text_31">
+    <g transform="translate(263.123828 11.411719) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_folds_geometry-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="tut_folds_geometry-LinLibertineO-2d" d="M 1734 1427  C 1818 1427 1907 1606 1907 1683  C 1907 1747 1882 1811 1818 1811  L 416 1811  C 339 1811 256 1664 256 1549  C 256 1485 294 1427 352 1427  L 1734 1427  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-28" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-62" transform="translate(29.799988 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(79.099976 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(108.899963 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(133.899948 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-41" transform="translate(158.899933 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(228.399918 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(278.999908 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-70" transform="translate(324.699905 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(376.599899 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-69" transform="translate(408.19989 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-76" transform="translate(435.299881 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(484.999878 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(529.699875 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-53" transform="translate(554.69986 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-2d" transform="translate(603.199844 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-63" transform="translate(636.999832 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-75" transform="translate(679.79982 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-72" transform="translate(732.899811 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-76" transform="translate(770.099808 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(819.799805 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(864.499802 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-63" transform="translate(889.499786 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(932.299774 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(982.699768 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(1036.899765 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-69" transform="translate(1068.499756 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(1095.599747 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-75" transform="translate(1149.799744 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(1202.899734 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(1248.599731 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-69" transform="translate(1280.199722 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(1307.299713 0)" />
+     <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(1357.699707 0)" />
+    </g>
+   </g>
+   <g id="tut_folds_geometry-legend_2">
+    <g id="tut_folds_geometry-line2d_28">
+     <path d="M 300.590205 202.77159  L 309.710205 202.77159  L 318.830205 202.77159  " fill="none" stroke="#c7cdd4" stroke-width="1.8" stroke-linecap="square" />
+    </g>
+    <g id="tut_folds_geometry-text_32">
+     <g transform="translate(323.390205 205.43159) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-45" transform="translate(0 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-78" transform="translate(55.699997 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-61" transform="translate(104.699982 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-63" transform="translate(150.399979 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(193.199966 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(224.799957 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-70" transform="translate(249.799942 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-3d" transform="translate(314.359933 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(385.019916 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-33" transform="translate(440.705584 31.3) scale(0.7)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2212" transform="translate(491.110883 0.565625)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineOI-75" transform="translate(561.770865 0.565625)" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-line2d_29">
+     <path d="M 300.590205 212.636153  L 309.710205 212.636153  L 318.830205 212.636153  " fill="none" stroke="#17365d" stroke-width="1.25" stroke-linecap="square" />
+     <g>
+      <use xlink:href="#tut_folds_geometry-ma17438a77e" x="309.710205" y="212.636153" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_33">
+     <g transform="translate(323.390205 215.296153) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-2013" d="M 422 1523  L 3008 1523  C 3091 1523 3174 1651 3174 1728  C 3174 1786 3155 1837 3085 1837  L 499 1837  C 422 1837 333 1709 333 1632  C 333 1581 352 1523 422 1523  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-4d" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(83.899994 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(134.299988 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-72" transform="translate(184.699982 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(221.899979 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2013" transform="translate(266.599976 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-50" transform="translate(321.399963 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(375.499954 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6e" transform="translate(420.199951 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-72" transform="translate(474.399948 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(511.599945 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-73" transform="translate(561.999939 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-65" transform="translate(600.999924 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(645.699921 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-28" transform="translate(670.699905 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-33" transform="translate(700.499893 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(746.999878 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(793.499863 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-70" transform="translate(818.499847 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-74" transform="translate(870.399841 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-73" transform="translate(901.999832 0)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(940.999817 0)" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-PathCollection_4">
+     <defs>
+      <path id="tut_folds_geometry-me97ed9e3b0" d="M 0 3.316625  C 0.879579 3.316625 1.723251 2.967164 2.345208 2.345208  C 2.967164 1.723251 3.316625 0.879579 3.316625 0  C 3.316625 -0.879579 2.967164 -1.723251 2.345208 -2.345208  C 1.723251 -2.967164 0.879579 -3.316625 0 -3.316625  C -0.879579 -3.316625 -1.723251 -2.967164 -2.345208 -2.345208  C -2.967164 -1.723251 -3.316625 -0.879579 -3.316625 0  C -3.316625 0.879579 -2.967164 1.723251 -2.345208 2.345208  C -1.723251 2.967164 -0.879579 3.316625 0 3.316625  z " />
+     </defs>
+     <g>
+      <use xlink:href="#tut_folds_geometry-me97ed9e3b0" x="309.710205" y="225.644028" fill="#8e2a3f" stroke="#8e2a3f" />
+     </g>
+    </g>
+    <g id="tut_folds_geometry-text_34">
+     <g transform="translate(323.390205 227.639028) scale(0.076 -0.076)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_folds_geometry-LinLibertineO-b1" d="M 1600 3328  L 1600 2310  L 544 2310  C 467 2310 384 2189 384 2093  C 384 2042 422 1990 480 1990  L 1600 1990  L 1600 902  C 1600 845 1651 806 1702 806  C 1798 806 1920 890 1920 966  L 1920 1990  L 2963 1990  C 3046 1990 3136 2138 3136 2202  C 3136 2253 3110 2310 3046 2310  L 1920 2310  L 1920 3411  C 1920 3475 1862 3501 1811 3501  C 1747 3501 1600 3411 1600 3328  z M 2963 237  C 3046 237 3136 384 3136 448  C 3136 499 3110 557 3046 557  L 544 557  C 467 557 384 435 384 339  C 384 288 422 237 480 237  L 2963 237  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-LinLibertineO-2f" d="M 1875 4134  L 1613 4134  L 96 -378  L 358 -378  L 1875 4134  z " transform="scale(0.015625)" />
+       <path id="tut_folds_geometry-STIXGeneral-Regular-221a" d="M 6163 6227  L 3104 -1658  L 2899 -1658  L 1606 1734  Q 1466 2112 1210 2112  Q 1011 2112 794 1914  L 717 2042  L 1715 2835  L 1837 2835  L 3142 -595  L 3168 -595  L 5818 6227  L 6163 6227  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-46" transform="translate(0 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6f" transform="translate(48.499985 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-6c" transform="translate(98.899979 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-64" transform="translate(125.299973 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-73" transform="translate(175.899963 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-20" transform="translate(214.899948 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-b1" transform="translate(239.899933 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-32" transform="translate(294.899918 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-2f" transform="translate(341.399902 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-28" transform="translate(373.69989 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-33" transform="translate(403.499878 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-STIXGeneral-Regular-221a" transform="translate(449.999863 0.703125)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-33" transform="translate(555.29985 0.75)" />
+      <use xlink:href="#tut_folds_geometry-LinLibertineO-29" transform="translate(614.299835 0.703125)" />
+      <path d="M 542.79985 91.5  L 542.79985 97.75  L 614.299835 97.75  L 614.299835 91.5  L 542.79985 91.5  z " />
+     </g>
+    </g>
+   </g>
+   <g id="tut_folds_geometry-PathCollection_5">
+    <g clip-path="url(#tut_folds_geometry-pa293d7a516)">
+     <use xlink:href="#tut_folds_geometry-me97ed9e3b0" x="322.475106" y="58.106418" fill="#8e2a3f" stroke="#8e2a3f" />
+     <use xlink:href="#tut_folds_geometry-me97ed9e3b0" x="375.288242" y="116.650251" fill="#8e2a3f" stroke="#8e2a3f" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_folds_geometry-p0270fdec4e">
+   <rect x="41.476328" y="17.411719" width="171.515692" height="139.933231" />
+  </clipPath>
+  <clipPath id="tut_folds_geometry-pa293d7a516">
+   <rect x="263.123828" y="17.411719" width="171.515692" height="139.933231" />
+  </clipPath>
+ </defs>
+</svg>

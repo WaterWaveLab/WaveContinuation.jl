@@ -1,0 +1,708 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 237.762926" role="img" aria-label="Left panel, transcritical crossing showing the primary line, both algebraically switched arms of u equals p, and why a purely perpendicular predictor misses the branch. Right panel, level contours of u squared plus p squared showing the isolated zero with negative projected-Hessian discriminant where branch switching is refused." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="tut_branching_transcritical-figure_1">
+  <g id="tut_branching_transcritical-patch_1">
+   <path d="M 0 237.762926  L 439.67952 237.762926  L 439.67952 -0  L 0 -0  L 0 237.762926  z " fill="none" />
+  </g>
+  <g id="tut_branching_transcritical-axes_1">
+   <g id="tut_branching_transcritical-patch_2">
+    <path d="M 41.476328 168.968989  L 216.83952 168.968989  L 216.83952 17.7  L 41.476328 17.7  L 41.476328 168.968989  z " fill="none" />
+   </g>
+   <g id="tut_branching_transcritical-matplotlib.axis_1">
+    <g id="tut_branching_transcritical-xtick_1">
+     <g id="tut_branching_transcritical-line2d_1">
+      <defs>
+       <path id="tut_branching_transcritical-m3d8429c271" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="59.012647" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_1">
+      <g transform="translate(50.937647 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_branching_transcritical-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="tut_branching_transcritical-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="tut_branching_transcritical-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="tut_branching_transcritical-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_2">
+     <g id="tut_branching_transcritical-line2d_2">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="94.085286" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_2">
+      <g transform="translate(86.010286 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <defs>
+        <path id="tut_branching_transcritical-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_3">
+     <g id="tut_branching_transcritical-line2d_3">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="129.157924" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_3">
+      <g transform="translate(123.695424 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_4">
+     <g id="tut_branching_transcritical-line2d_4">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="164.230562" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_4">
+      <g transform="translate(158.768062 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_5">
+     <g id="tut_branching_transcritical-line2d_5">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="199.303201" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_5">
+      <g transform="translate(193.840701 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_6">
+     <g transform="translate(101.910424 195.589614) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-matplotlib.axis_2">
+    <g id="tut_branching_transcritical-ytick_1">
+     <g id="tut_branching_transcritical-line2d_6">
+      <defs>
+       <path id="tut_branching_transcritical-m99c424ef64" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="41.476328" y="153.84209" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_7">
+      <g transform="translate(18.826328 157.157441) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_2">
+     <g id="tut_branching_transcritical-line2d_7">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="41.476328" y="123.588292" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_8">
+      <g transform="translate(18.826328 126.903644) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_3">
+     <g id="tut_branching_transcritical-line2d_8">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="41.476328" y="93.334494" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_9">
+      <g transform="translate(24.051328 96.649846) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_4">
+     <g id="tut_branching_transcritical-line2d_9">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="41.476328" y="63.080697" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_10">
+      <g transform="translate(24.051328 66.396048) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_5">
+     <g id="tut_branching_transcritical-line2d_10">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="41.476328" y="32.826899" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_11">
+      <g transform="translate(24.051328 36.14225) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_12">
+     <g transform="translate(12.368672 109.346994) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(125.799973 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(157.399963 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(202.09996 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(227.099945 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(252.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-line2d_11">
+    <path d="M 41.476328 93.334494  L 43.247673 93.334494  L 45.019019 93.334494  L 46.790364 93.334494  L 48.56171 93.334494  L 50.333055 93.334494  L 52.1044 93.334494  L 53.875746 93.334494  L 55.647091 93.334494  L 57.418436 93.334494  L 59.189782 93.334494  L 60.961127 93.334494  L 62.732473 93.334494  L 64.503818 93.334494  L 66.275163 93.334494  L 68.046509 93.334494  L 69.817854 93.334494  L 71.589199 93.334494  L 73.360545 93.334494  L 75.13189 93.334494  L 76.903236 93.334494  L 78.674581 93.334494  L 80.445926 93.334494  L 82.217272 93.334494  L 83.988617 93.334494  L 85.759962 93.334494  L 87.531308 93.334494  L 89.302653 93.334494  L 91.073999 93.334494  L 92.845344 93.334494  L 94.616689 93.334494  L 96.388035 93.334494  L 98.15938 93.334494  L 99.930725 93.334494  L 101.702071 93.334494  L 103.473416 93.334494  L 105.244762 93.334494  L 107.016107 93.334494  L 108.787452 93.334494  L 110.558798 93.334494  L 112.330143 93.334494  L 114.101488 93.334494  L 115.872834 93.334494  L 117.644179 93.334494  L 119.415525 93.334494  L 121.18687 93.334494  L 122.958215 93.334494  L 124.729561 93.334494  L 126.500906 93.334494  L 128.272251 93.334494  L 130.043597 93.334494  L 131.814942 93.334494  L 133.586287 93.334494  L 135.357633 93.334494  L 137.128978 93.334494  L 138.900324 93.334494  L 140.671669 93.334494  L 142.443014 93.334494  L 144.21436 93.334494  L 145.985705 93.334494  L 147.75705 93.334494  L 149.528396 93.334494  L 151.299741 93.334494  L 153.071087 93.334494  L 154.842432 93.334494  L 156.613777 93.334494  L 158.385123 93.334494  L 160.156468 93.334494  L 161.927813 93.334494  L 163.699159 93.334494  L 165.470504 93.334494  L 167.24185 93.334494  L 169.013195 93.334494  L 170.78454 93.334494  L 172.555886 93.334494  L 174.327231 93.334494  L 176.098576 93.334494  L 177.869922 93.334494  L 179.641267 93.334494  L 181.412613 93.334494  L 183.183958 93.334494  L 184.955303 93.334494  L 186.726649 93.334494  L 188.497994 93.334494  L 190.269339 93.334494  L 192.040685 93.334494  L 193.81203 93.334494  L 195.583376 93.334494  L 197.354721 93.334494  L 199.126066 93.334494  L 200.897412 93.334494  L 202.668757 93.334494  L 204.440102 93.334494  L 206.211448 93.334494  L 207.982793 93.334494  L 209.754139 93.334494  L 211.525484 93.334494  L 213.296829 93.334494  L 215.068175 93.334494  L 216.83952 93.334494  " clip-path="url(#tut_branching_transcritical-p0fcdd62899)" fill="none" stroke="#5c6670" stroke-width="1.5" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-line2d_12">
+    <path d="M 130.043597 92.57051  L 131.814942 91.04254  L 133.586287 89.51457  L 135.357633 87.986601  L 137.128978 86.458631  L 138.900324 84.930662  L 140.671669 83.402692  L 142.443014 81.874722  L 144.21436 80.346753  L 145.985705 78.818783  L 147.75705 77.290814  L 149.528396 75.762844  L 151.299741 74.234875  L 153.071087 72.706905  L 154.842432 71.178935  L 156.613777 69.650966  L 158.385123 68.122996  L 160.156468 66.595027  L 161.927813 65.067057  L 163.699159 63.539087  L 165.470504 62.011118  L 167.24185 60.483148  L 169.013195 58.955179  L 170.78454 57.427209  L 172.555886 55.89924  L 174.327231 54.37127  L 176.098576 52.8433  L 177.869922 51.315331  L 179.641267 49.787361  L 181.412613 48.259392  L 183.183958 46.731422  L 184.955303 45.203452  L 186.726649 43.675483  L 188.497994 42.147513  L 190.269339 40.619544  L 192.040685 39.091574  L 193.81203 37.563605  L 195.583376 36.035635  L 197.354721 34.507665  L 199.126066 32.979696  L 200.897412 31.451726  L 202.668757 29.923757  L 204.440102 28.395787  L 206.211448 26.867817  L 207.982793 25.339848  L 209.754139 23.811878  L 211.525484 22.283909  L 213.296829 20.755939  L 215.068175 19.22797  L 216.83952 17.7  " clip-path="url(#tut_branching_transcritical-p0fcdd62899)" fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-line2d_13">
+    <path d="M 41.476328 168.968989  L 43.247673 167.441019  L 45.019019 165.91305  L 46.790364 164.38508  L 48.56171 162.85711  L 50.333055 161.329141  L 52.1044 159.801171  L 53.875746 158.273202  L 55.647091 156.745232  L 57.418436 155.217262  L 59.189782 153.689293  L 60.961127 152.161323  L 62.732473 150.633354  L 64.503818 149.105384  L 66.275163 147.577415  L 68.046509 146.049445  L 69.817854 144.521475  L 71.589199 142.993506  L 73.360545 141.465536  L 75.13189 139.937567  L 76.903236 138.409597  L 78.674581 136.881627  L 80.445926 135.353658  L 82.217272 133.825688  L 83.988617 132.297719  L 85.759962 130.769749  L 87.531308 129.24178  L 89.302653 127.71381  L 91.073999 126.18584  L 92.845344 124.657871  L 94.616689 123.129901  L 96.388035 121.601932  L 98.15938 120.073962  L 99.930725 118.545992  L 101.702071 117.018023  L 103.473416 115.490053  L 105.244762 113.962084  L 107.016107 112.434114  L 108.787452 110.906145  L 110.558798 109.378175  L 112.330143 107.850205  L 114.101488 106.322236  L 115.872834 104.794266  L 117.644179 103.266297  L 119.415525 101.738327  L 121.18687 100.210357  L 122.958215 98.682388  L 124.729561 97.154418  L 126.500906 95.626449  L 128.272251 94.098479  " clip-path="url(#tut_branching_transcritical-p0fcdd62899)" fill="none" stroke-dasharray="6.105,2.64" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+   </g>
+   <g id="tut_branching_transcritical-patch_3">
+    <path d="M 41.476328 168.968989  L 41.476328 17.7  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-patch_4">
+    <path d="M 41.476328 168.968989  L 216.83952 168.968989  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-patch_5">
+    <path d="M 85.224666 50.07935  Q 106.232669 56.296333 126.275804 62.227779  " fill="none" stroke="#b66a19" stroke-width="0.9" stroke-linecap="round" />
+    <path d="M 123.792099 59.907605  L 126.275804 62.227779  L 122.929441 62.822638  " fill="none" stroke="#b66a19" stroke-width="0.9" stroke-linecap="round" />
+   </g>
+   <g id="tut_branching_transcritical-text_13">
+    <g transform="translate(50.595214 46.13857) scale(0.076 -0.076)" fill="#b66a19">
+     <defs>
+      <path id="tut_branching_transcritical-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-50" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(54.099991 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(98.799988 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-70" transform="translate(135.999985 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(187.899979 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(209.899963 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-66" transform="translate(234.899948 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(265.899933 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(311.59993 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6c" transform="translate(338.699921 0)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(365.099915 0)" />
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-text_14">
+    <g transform="translate(41.476328 11.7) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_branching_transcritical-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-28" transform="translate(0 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(29.799988 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-29" transform="translate(75.499985 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(105.299973 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(130.299957 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-54" transform="translate(155.299942 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(214.999939 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(252.199936 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6e" transform="translate(297.899933 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(352.09993 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-63" transform="translate(391.099915 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(433.899902 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(471.099899 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(498.19989 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(529.799881 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-63" transform="translate(556.899872 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(599.69986 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6c" transform="translate(645.399857 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(671.79985 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-63" transform="translate(696.799835 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(739.599823 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6f" transform="translate(776.79982 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(827.199814 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(866.199799 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(905.199783 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6e" transform="translate(932.299774 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-67" transform="translate(986.499771 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(1036.499756 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(1061.499741 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-28" transform="translate(1113.599731 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(1143.399719 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(1211.159708 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(1281.81969 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-29" transform="translate(1330.719684 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(1376.179669 0.203125)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(1446.839651 0.203125)" />
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-patch_6">
+    <path d="M 129.157924 91.331731  Q 129.157924 76.691911 129.157924 63.505534  " fill="none" stroke="#b66a19" stroke-width="1.3" stroke-linecap="round" />
+    <path d="M 127.057924 67.705534  L 129.157924 63.505534  L 131.257924 67.705534  z " fill="#b66a19" stroke="#b66a19" stroke-width="1.3" stroke-linecap="round" />
+   </g>
+   <g id="tut_branching_transcritical-legend_1">
+    <g id="tut_branching_transcritical-line2d_14">
+     <path d="M 46.868924 216.463926  L 55.388924 216.463926  L 63.908924 216.463926  " fill="none" stroke="#5c6670" stroke-width="1.5" stroke-linecap="square" />
+    </g>
+    <g id="tut_branching_transcritical-text_15">
+     <g transform="translate(68.168924 218.948926) scale(0.071 -0.071)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(91.299988 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(118.399979 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(197.399963 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(243.09996 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-79" transform="translate(280.299957 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(331.799942 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(356.799927 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(424.559915 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(495.219897 0.796875)" />
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-line2d_15">
+     <path d="M 46.868924 225.622926  L 55.388924 225.622926  L 63.908924 225.622926  " fill="none" stroke="#17365d" stroke-width="1.65" stroke-linecap="square" />
+    </g>
+    <g id="tut_branching_transcritical-text_16">
+     <g transform="translate(68.168924 228.107926) scale(0.071 -0.071)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-68" d="M 1069 1824  C 1069 1965 1126 2042 1178 2099  C 1421 2336 1741 2477 1997 2477  C 2125 2477 2259 2387 2336 2246  C 2400 2118 2413 1946 2413 1754  L 2413 781  C 2413 256 2349 230 2016 198  C 1984 160 1984 26 2016 -13  C 2195 -6 2413 0 2669 0  C 2925 0 3136 -6 3347 -13  C 3379 26 3379 160 3347 198  C 2989 230 2918 256 2918 781  L 2918 1734  C 2918 2086 2893 2394 2746 2592  C 2637 2733 2438 2810 2214 2810  C 1894 2810 1517 2726 1126 2291  C 1101 2266 1062 2202 1062 2291  L 1069 3731  C 1069 4147 1094 4403 1094 4403  C 1094 4448 1069 4467 1011 4467  C 851 4403 371 4314 115 4294  C 102 4243 115 4141 154 4102  C 486 4083 563 4115 563 3578  L 563 781  C 563 250 486 224 115 198  C 77 160 77 26 115 -13  C 326 -6 563 0 819 0  C 1062 0 1267 -6 1446 -13  C 1485 26 1485 160 1446 198  C 1126 224 1069 250 1069 781  L 1069 1824  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-2b" d="M 1600 2784  L 1600 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 1600 1446  L 1600 358  C 1600 301 1651 262 1702 262  C 1798 262 1920 346 1920 422  L 1920 1446  L 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 1920 1766  L 1920 2867  C 1920 2931 1862 2957 1811 2957  C 1747 2957 1600 2867 1600 2784  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-77" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(123.199966 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(150.299957 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-63" transform="translate(181.899948 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-68" transform="translate(224.699936 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(278.499924 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-64" transform="translate(323.199921 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(373.799911 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(398.799896 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(444.499893 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(481.69989 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(560.699875 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-2b" transform="translate(585.69986 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(640.699844 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(708.459833 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(779.119815 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-line2d_16">
+     <path d="M 131.287924 216.463926  L 139.807924 216.463926  L 148.327924 216.463926  " fill="none" stroke-dasharray="6.105,2.64" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.65" />
+    </g>
+    <g id="tut_branching_transcritical-text_17">
+     <g transform="translate(152.587924 218.948926) scale(0.071 -0.071)" fill="#1c1c1c">
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-77" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(123.199966 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(150.299957 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-63" transform="translate(181.899948 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-68" transform="translate(224.699936 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(278.499924 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-64" transform="translate(323.199921 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(373.799911 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(398.799896 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(444.499893 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(481.69989 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(560.699875 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(585.69986 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(640.699844 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(708.459833 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(779.119815 0.203125)" />
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-PathCollection_1">
+     <defs>
+      <path id="tut_branching_transcritical-mf2ca88c41e" d="M 0 3.316625  C 0.879579 3.316625 1.723251 2.967164 2.345208 2.345208  C 2.967164 1.723251 3.316625 0.879579 3.316625 0  C 3.316625 -0.879579 2.967164 -1.723251 2.345208 -2.345208  C 1.723251 -2.967164 0.879579 -3.316625 0 -3.316625  C -0.879579 -3.316625 -1.723251 -2.967164 -2.345208 -2.345208  C -2.967164 -1.723251 -3.316625 -0.879579 -3.316625 0  C -3.316625 0.879579 -2.967164 1.723251 -2.345208 2.345208  C -1.723251 2.967164 -0.879579 3.316625 0 3.316625  z " />
+     </defs>
+     <g>
+      <use xlink:href="#tut_branching_transcritical-mf2ca88c41e" x="139.807924" y="226.315176" fill="#007f86" stroke="#007f86" />
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_18">
+     <g transform="translate(152.587924 228.178926) scale(0.071 -0.071)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-42" d="M 1222 3520  C 1222 3859 1222 3923 1779 3923  C 2138 3923 2605 3731 2605 3078  C 2605 2534 2227 2342 1696 2342  L 1222 2342  L 1222 3520  z M 1222 2125  L 1664 2125  C 2541 2125 2906 1632 2906 1056  C 2906 589 2726 198 1754 198  C 1306 198 1222 365 1222 755  L 1222 2125  z M 947 4128  C 717 4128 371 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 710 0 954 0  C 1178 0 1350 -13 1888 -13  C 3162 -13 3501 627 3501 1178  C 3501 1792 3072 2144 2515 2304  L 2515 2317  C 2835 2477 3123 2803 3123 3155  C 3123 3584 2938 4141 1747 4141  C 1523 4141 1178 4128 947 4128  z " transform="scale(0.015625)" />
+       <path id="tut_branching_transcritical-LinLibertineO-394" d="M 1920 3565  L 1933 3565  L 3200 218  L 621 218  L 1920 3565  z M 2253 4211  L 1856 4211  L 224 128  C 198 64 192 64 192 45  C 192 6 243 0 326 0  L 3706 0  C 3814 0 3840 13 3840 38  C 3840 51 3834 70 3814 128  L 2253 4211  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-69" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(75.599976 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-70" transform="translate(154.59996 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6c" transform="translate(206.499954 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(232.899948 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(277.599945 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-42" transform="translate(302.59993 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-50" transform="translate(361.399918 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(415.499908 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-28" transform="translate(440.499893 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-394" transform="translate(470.299881 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(549.559869 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-2b" transform="translate(620.219852 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" transform="translate(675.219836 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-29" transform="translate(721.719821 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-PathCollection_2">
+    <g clip-path="url(#tut_branching_transcritical-p0fcdd62899)">
+     <use xlink:href="#tut_branching_transcritical-mf2ca88c41e" x="129.157924" y="93.334494" fill="#007f86" stroke="#007f86" />
+    </g>
+   </g>
+  </g>
+  <g id="tut_branching_transcritical-axes_2">
+   <g id="tut_branching_transcritical-patch_7">
+    <path d="M 259.276328 168.968989  L 434.63952 168.968989  L 434.63952 17.7  L 259.276328 17.7  L 259.276328 168.968989  z " fill="none" />
+   </g>
+   <g id="tut_branching_transcritical-matplotlib.axis_3">
+    <g id="tut_branching_transcritical-xtick_6">
+     <g id="tut_branching_transcritical-line2d_17">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="265.771261" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_19">
+      <g transform="translate(257.696261 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_7">
+     <g id="tut_branching_transcritical-line2d_18">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="306.364593" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_20">
+      <g transform="translate(298.289593 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_8">
+     <g id="tut_branching_transcritical-line2d_19">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="346.957924" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_21">
+      <g transform="translate(341.495424 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_9">
+     <g id="tut_branching_transcritical-line2d_20">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="387.551256" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_22">
+      <g transform="translate(382.088756 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-xtick_10">
+     <g id="tut_branching_transcritical-line2d_21">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m3d8429c271" x="428.144587" y="168.968989" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_23">
+      <g transform="translate(422.682087 182.099692) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_24">
+     <g transform="translate(319.710424 195.589614) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-matplotlib.axis_4">
+    <g id="tut_branching_transcritical-ytick_6">
+     <g id="tut_branching_transcritical-line2d_22">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="259.276328" y="163.366434" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_25">
+      <g transform="translate(236.626328 166.681785) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_7">
+     <g id="tut_branching_transcritical-line2d_23">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="259.276328" y="128.350464" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_26">
+      <g transform="translate(236.626328 131.665816) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_8">
+     <g id="tut_branching_transcritical-line2d_24">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="259.276328" y="93.334494" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_27">
+      <g transform="translate(241.851328 96.649846) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_9">
+     <g id="tut_branching_transcritical-line2d_25">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="259.276328" y="58.318525" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_28">
+      <g transform="translate(241.851328 61.633876) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-ytick_10">
+     <g id="tut_branching_transcritical-line2d_26">
+      <g>
+       <use xlink:href="#tut_branching_transcritical-m99c424ef64" x="259.276328" y="23.302555" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="tut_branching_transcritical-text_29">
+      <g transform="translate(241.851328 26.617907) scale(0.095 -0.095)" fill="#1c1c1c">
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-31" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_30">
+     <g transform="translate(230.168672 109.346994) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(125.799973 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(157.399963 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(202.09996 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(227.099945 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(252.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-QuadContourSet_1">
+    <path d="M 343.54672 115.280262  L 342.290259 115.109131  L 342.182238 115.093601  L 340.817756 114.832044  L 339.453275 114.505097  L 338.088793 114.112761  L 337.55031 113.932124  L 336.724311 113.638737  L 335.359829 113.084851  L 334.637791 112.755116  L 333.995348 112.443393  L 332.630866 111.707764  L 332.412239 111.578109  L 331.266384 110.853268  L 330.611149 110.401101  L 329.901902 109.876703  L 329.087149 109.224094  L 328.537421 108.749896  L 327.780864 108.047087  L 327.172939 107.435288  L 326.648751 106.870079  L 325.808457 105.881661  L 325.658151 105.693072  L 324.80535 104.516065  L 324.443976 103.96189  L 324.06172 103.339057  L 323.419611 102.16205  L 323.079494 101.44954  L 322.870084 100.985042  L 322.415257 99.808035  L 322.036234 98.631028  L 321.733016 97.45402  L 321.715012 97.36084  L 321.516624 96.277013  L 321.372994 95.100005  L 321.301179 93.922998  L 321.301179 92.745991  L 321.372994 91.568983  L 321.516624 90.391976  L 321.715012 89.308148  L 321.733016 89.214969  L 322.036234 88.037961  L 322.415257 86.860954  L 322.870084 85.683946  L 323.079494 85.219449  L 323.419611 84.506939  L 324.06172 83.329932  L 324.443976 82.707099  L 324.80535 82.152924  L 325.658151 80.975917  L 325.808457 80.787328  L 326.648751 79.798909  L 327.172939 79.233701  L 327.780864 78.621902  L 328.537421 77.919093  L 329.087149 77.444895  L 329.901902 76.792286  L 330.611149 76.267887  L 331.266384 75.81572  L 332.412239 75.09088  L 332.630866 74.961225  L 333.995348 74.225596  L 334.637791 73.913873  L 335.359829 73.584137  L 336.724311 73.030252  L 337.55031 72.736865  L 338.088793 72.556227  L 339.453275 72.163891  L 340.817756 71.836945  L 342.182238 71.575388  L 342.290259 71.559858  L 343.54672 71.388727  L 344.911201 71.264832  L 346.275683 71.202884  L 347.640165 71.202884  L 349.004647 71.264832  L 350.369128 71.388727  L 351.625589 71.559858  L 351.73361 71.575388  L 353.098092 71.836945  L 354.462574 72.163891  L 355.827055 72.556227  L 356.365538 72.736865  L 357.191537 73.030252  L 358.556019 73.584137  L 359.278057 73.913873  L 359.9205 74.225596  L 361.284982 74.961225  L 361.503609 75.09088  L 362.649464 75.81572  L 363.304699 76.267887  L 364.013946 76.792286  L 364.828699 77.444895  L 365.378427 77.919093  L 366.134984 78.621902  L 366.742909 79.233701  L 367.267098 79.798909  L 368.107391 80.787328  L 368.257697 80.975917  L 369.110498 82.152924  L 369.471873 82.707099  L 369.854128 83.329932  L 370.496237 84.506939  L 370.836354 85.219449  L 371.045764 85.683946  L 371.500592 86.860954  L 371.879614 88.037961  L 372.182832 89.214969  L 372.200836 89.308148  L 372.399225 90.391976  L 372.542854 91.568983  L 372.614669 92.745991  L 372.614669 93.922998  L 372.542854 95.100005  L 372.399225 96.277013  L 372.200836 97.36084  L 372.182832 97.45402  L 371.879614 98.631028  L 371.500592 99.808035  L 371.045764 100.985042  L 370.836354 101.44954  L 370.496237 102.16205  L 369.854128 103.339057  L 369.471873 103.96189  L 369.110498 104.516065  L 368.257697 105.693072  L 368.107391 105.881661  L 367.267098 106.870079  L 366.742909 107.435288  L 366.134984 108.047087  L 365.378427 108.749896  L 364.828699 109.224094  L 364.013946 109.876703  L 363.304699 110.401101  L 362.649464 110.853268  L 361.503609 111.578109  L 361.284982 111.707764  L 359.9205 112.443393  L 359.278057 112.755116  L 358.556019 113.084851  L 357.191537 113.638737  L 356.365538 113.932124  L 355.827055 114.112761  L 354.462574 114.505097  L 353.098092 114.832044  L 351.73361 115.093601  L 351.625589 115.109131  L 350.369128 115.280262  L 349.004647 115.404157  L 347.640165 115.466105  L 346.275683 115.466105  L 344.911201 115.404157  L 343.54672 115.280262  z " clip-path="url(#tut_branching_transcritical-pd01588a5eb)" fill="none" stroke="#c7cdd4" stroke-width="1.05" />
+    <path d="M 344.911201 131.650989  L 342.182238 131.469074  L 338.088793 130.917352  L 335.359829 130.364191  L 331.266384 129.224882  L 328.070817 128.056212  L 325.400179 126.879205  L 323.079494 125.692934  L 320.35053 124.062875  L 317.621567 122.160754  L 314.790978 119.81716  L 312.16364 117.215239  L 310.35507 115.109131  L 308.616597 112.755116  L 307.139171 110.401101  L 305.896689 108.047087  L 304.866414 105.693072  L 303.97675 103.160667  L 303.38885 100.985042  L 302.919809 98.631028  L 302.612268 96.151956  L 302.49701 93.922998  L 302.538358 91.568983  L 302.749249 89.214969  L 303.13301 86.860954  L 303.68733 84.506939  L 304.426258 82.152924  L 305.350896 79.798909  L 306.705713 77.0424  L 308.070195 74.738697  L 309.445415 72.736865  L 311.335111 70.38285  L 313.540203 68.028836  L 316.257085 65.587158  L 319.273443 63.320806  L 321.715012 61.760726  L 324.443976 60.261112  L 327.172939 58.986679  L 329.901902 57.914909  L 332.630866 57.02619  L 335.566634 56.258762  L 339.453275 55.530948  L 343.54672 55.089571  L 346.275683 54.982333  L 350.369128 55.089571  L 354.462574 55.530948  L 358.556019 56.304798  L 362.649464 57.444106  L 365.845031 58.612777  L 368.515669 59.789784  L 370.836354 60.976055  L 373.565318 62.606114  L 376.294281 64.508235  L 379.12487 66.851828  L 381.752208 69.45375  L 383.560778 71.559858  L 385.299252 73.913873  L 386.776677 76.267887  L 388.019159 78.621902  L 389.049434 80.975917  L 389.939099 83.508322  L 390.526998 85.683946  L 390.996039 88.037961  L 391.30358 90.517033  L 391.418838 92.745991  L 391.37749 95.100005  L 391.166599 97.45402  L 390.782839 99.808035  L 390.228518 102.16205  L 389.48959 104.516065  L 388.564952 106.870079  L 387.210135 109.626589  L 385.845653 111.930291  L 384.470433 113.932124  L 382.580737 116.286138  L 380.375645 118.640153  L 377.658763 121.08183  L 374.642406 123.348183  L 372.200836 124.908262  L 369.471873 126.407876  L 366.742909 127.682309  L 364.013946 128.754079  L 361.284982 129.642799  L 358.349215 130.410227  L 354.462574 131.13804  L 350.369128 131.579418  L 347.640165 131.686656  L 344.911201 131.650989  L 344.911201 131.650989  " clip-path="url(#tut_branching_transcritical-pd01588a5eb)" fill="none" stroke="#5c6670" stroke-width="1.05" />
+    <path d="M 338.088793 147.037375  L 333.995348 146.41295  L 329.901902 145.546141  L 325.808457 144.420036  L 321.715012 143.016116  L 317.621567 141.314052  L 314.561432 139.826286  L 310.799158 137.714642  L 308.070195 135.962596  L 305.260903 133.941249  L 302.371416 131.587234  L 299.812156 129.23322  L 297.154341 126.451489  L 294.575291 123.348183  L 292.862193 120.994168  L 290.637277 117.463146  L 288.967451 114.313016  L 287.602969 111.250508  L 286.42998 108.047087  L 285.425104 104.516065  L 284.70122 100.985042  L 284.256281 97.45402  L 284.078305 93.922998  L 284.167293 90.391976  L 284.523245 86.860954  L 285.152208 83.329932  L 286.061863 79.798909  L 287.267275 76.267887  L 288.243165 73.913873  L 289.980253 70.38285  L 291.696414 67.449695  L 293.696779 64.497814  L 295.789859 61.802685  L 298.518823 58.741639  L 301.05415 56.258762  L 303.771011 53.904747  L 306.705713 51.657504  L 309.434677 49.806694  L 312.391508 48.01971  L 316.257085 45.994522  L 319.612005 44.488688  L 323.079494 43.152237  L 327.172939 41.845103  L 331.266384 40.805309  L 335.359829 40.020637  L 339.453275 39.478091  L 343.54672 39.171045  L 347.640165 39.094284  L 351.73361 39.247807  L 355.827055 39.631614  L 359.9205 40.256039  L 364.013946 41.122848  L 368.107391 42.248952  L 372.200836 43.652873  L 376.294281 45.354937  L 379.354416 46.842703  L 383.11669 48.954347  L 385.845653 50.706393  L 388.654945 52.72774  L 391.544432 55.081754  L 394.103692 57.435769  L 396.761507 60.2175  L 399.340557 63.320806  L 401.053655 65.674821  L 403.278571 69.205843  L 404.948398 72.355973  L 406.312879 75.41848  L 407.485868 78.621902  L 408.490744 82.152924  L 409.214628 85.683946  L 409.659567 89.214969  L 409.837543 92.745991  L 409.748555 96.277013  L 409.392604 99.808035  L 408.76364 103.339057  L 407.853986 106.870079  L 406.648573 110.401101  L 405.672684 112.755116  L 403.935595 116.286138  L 402.219434 119.219294  L 400.219069 122.171175  L 398.125989 124.866304  L 395.397025 127.92735  L 392.861698 130.410227  L 390.144837 132.764242  L 387.210135 135.011485  L 384.481172 136.862295  L 381.52434 138.649279  L 377.658763 140.674467  L 374.303844 142.180301  L 370.836354 143.516752  L 366.742909 144.823886  L 362.649464 145.86368  L 358.556019 146.648352  L 354.462574 147.190898  L 350.369128 147.497943  L 346.275683 147.574705  L 342.182238 147.421182  L 338.088793 147.037375  L 338.088793 147.037375  " clip-path="url(#tut_branching_transcritical-pd01588a5eb)" fill="none" stroke="#007f86" stroke-width="1.05" />
+    <path d="M 332.630866 162.26673  L 332.150196 162.189426  L 331.266384 162.044837  L 329.901902 161.801318  L 328.537421 161.537506  L 327.172939 161.253401  L 326.092724 161.012419  L 325.808457 160.94789  L 324.443976 160.617502  L 323.079494 160.266465  L 321.715012 159.894778  L 321.508544 159.835411  L 320.35053 159.496496  L 318.986049 159.076137  L 317.694664 158.658404  L 317.621567 158.634329  L 316.257085 158.163526  L 314.892603 157.671323  L 314.388029 157.481397  L 313.528122 157.151726  L 312.16364 156.606815  L 311.435479 156.304389  L 310.799158 156.035121  L 309.434677 155.435514  L 308.758527 155.127382  L 308.070195 154.807666  L 306.705713 154.151258  L 306.302054 153.950375  L 305.341231 153.46284  L 304.026267 152.773367  L 303.97675 152.746885  L 302.612268 151.9936  L 301.914522 151.59636  L 301.247786 151.209028  L 299.928453 150.419352  L 299.883304 150.391766  L 298.518823 149.533532  L 298.068733 149.242345  L 297.154341 148.63819  L 296.310759 148.065338  L 295.789859 147.70392  L 294.64531 146.88833  L 294.425377 146.728126  L 293.065269 145.711323  L 293.060896 145.707979  L 291.696414 144.637972  L 291.567454 144.534315  L 290.331932 143.51812  L 290.141067 143.357308  L 288.967451 142.344942  L 288.781024 142.180301  L 287.602969 141.114535  L 287.482801 141.003293  L 286.242363 139.826286  L 286.238487 139.822514  L 285.059726 138.649279  L 284.874005 138.459564  L 283.928509 137.472271  L 283.509524 137.022941  L 282.845427 136.295264  L 282.145042 135.506505  L 281.807475 135.118256  L 280.81254 133.941249  L 280.78056 133.902304  L 279.865104 132.764242  L 279.416078 132.189113  L 278.955566 131.587234  L 278.082298 130.410227  L 278.051597 130.367513  L 277.252305 129.23322  L 276.687115 128.40441  L 276.454235 128.056212  L 275.693274 126.879205  L 275.322633 126.285447  L 274.965422 125.702197  L 274.270309 124.52519  L 273.958152 123.976297  L 273.607556 123.348183  L 272.975851 122.171175  L 272.59367 121.429415  L 272.373492 120.994168  L 271.802891 119.81716  L 271.257098 118.640153  L 271.229188 118.577099  L 270.744919 117.463146  L 270.257604 116.286138  L 269.864706 115.287231  L 269.795884 115.109131  L 269.364995 113.932124  L 268.958044 112.755116  L 268.575032 111.578109  L 268.500225 111.332899  L 268.220859 110.401101  L 267.891501 109.224094  L 267.585669 108.047087  L 267.303362 106.870079  L 267.135743 106.107699  L 267.046127 105.693072  L 266.814858 104.516065  L 266.606717 103.339057  L 266.421703 102.16205  L 266.259815 100.985042  L 266.121054 99.808035  L 266.00542 98.631028  L 265.912913 97.45402  L 265.843532 96.277013  L 265.797279 95.100005  L 265.774152 93.922998  L 265.774152 92.745991  L 265.797279 91.568983  L 265.843532 90.391976  L 265.912913 89.214969  L 266.00542 88.037961  L 266.121054 86.860954  L 266.259815 85.683946  L 266.421703 84.506939  L 266.606717 83.329932  L 266.814858 82.152924  L 267.046127 80.975917  L 267.135743 80.561289  L 267.303362 79.798909  L 267.585669 78.621902  L 267.891501 77.444895  L 268.220859 76.267887  L 268.500225 75.33609  L 268.575032 75.09088  L 268.958044 73.913873  L 269.364995 72.736865  L 269.795884 71.559858  L 269.864706 71.381758  L 270.257604 70.38285  L 270.744919 69.205843  L 271.229188 68.09189  L 271.257098 68.028836  L 271.802891 66.851828  L 272.373492 65.674821  L 272.59367 65.239573  L 272.975851 64.497814  L 273.607556 63.320806  L 273.958152 62.692692  L 274.270309 62.143799  L 274.965422 60.966791  L 275.322633 60.383542  L 275.693274 59.789784  L 276.454235 58.612777  L 276.687115 58.264579  L 277.252305 57.435769  L 278.051597 56.301476  L 278.082298 56.258762  L 278.955566 55.081754  L 279.416078 54.479876  L 279.865104 53.904747  L 280.78056 52.766685  L 280.81254 52.72774  L 281.807475 51.550732  L 282.145042 51.162483  L 282.845427 50.373725  L 283.509524 49.646048  L 283.928509 49.196718  L 284.874005 48.209425  L 285.059726 48.01971  L 286.238487 46.846475  L 286.242363 46.842703  L 287.482801 45.665695  L 287.602969 45.554454  L 288.781024 44.488688  L 288.967451 44.324047  L 290.141067 43.311681  L 290.331932 43.150869  L 291.567454 42.134673  L 291.696414 42.031016  L 293.060896 40.96101  L 293.065269 40.957666  L 294.425377 39.940862  L 294.64531 39.780658  L 295.789859 38.965069  L 296.310759 38.603651  L 297.154341 38.030799  L 298.068733 37.426644  L 298.518823 37.135457  L 299.883304 36.277222  L 299.928453 36.249636  L 301.247786 35.45996  L 301.914522 35.072629  L 302.612268 34.675389  L 303.97675 33.922104  L 304.026267 33.895622  L 305.341231 33.206149  L 306.302054 32.718614  L 306.705713 32.517731  L 308.070195 31.861323  L 308.758527 31.541607  L 309.434677 31.233475  L 310.799158 30.633868  L 311.435479 30.364599  L 312.16364 30.062174  L 313.528122 29.517263  L 314.388029 29.187592  L 314.892603 28.997666  L 316.257085 28.505463  L 317.621567 28.03466  L 317.694664 28.010585  L 318.986049 27.592852  L 320.35053 27.172492  L 321.508544 26.833577  L 321.715012 26.774211  L 323.079494 26.402524  L 324.443976 26.051487  L 325.808457 25.721099  L 326.092724 25.65657  L 327.172939 25.415588  L 328.537421 25.131483  L 329.901902 24.867671  L 331.266384 24.624152  L 332.150196 24.479563  L 332.630866 24.402259  L 333.995348 24.202766  L 335.359829 24.023223  L 336.724311 23.863629  L 338.088793 23.723984  L 339.453275 23.604288  L 340.817756 23.504542  L 342.182238 23.424744  L 343.54672 23.364897  L 344.911201 23.324998  L 346.275683 23.305049  L 347.640165 23.305049  L 349.004647 23.324998  L 350.369128 23.364897  L 351.73361 23.424744  L 353.098092 23.504542  L 354.462574 23.604288  L 355.827055 23.723984  L 357.191537 23.863629  L 358.556019 24.023223  L 359.9205 24.202766  L 361.284982 24.402259  L 361.765652 24.479563  L 362.649464 24.624152  L 364.013946 24.867671  L 365.378427 25.131483  L 366.742909 25.415588  L 367.823124 25.65657  L 368.107391 25.721099  L 369.471873 26.051487  L 370.836354 26.402524  L 372.200836 26.774211  L 372.407304 26.833577  L 373.565318 27.172492  L 374.9298 27.592852  L 376.221184 28.010585  L 376.294281 28.03466  L 377.658763 28.505463  L 379.023245 28.997666  L 379.527819 29.187592  L 380.387726 29.517263  L 381.752208 30.062174  L 382.480369 30.364599  L 383.11669 30.633868  L 384.481172 31.233475  L 385.157321 31.541607  L 385.845653 31.861323  L 387.210135 32.517731  L 387.613794 32.718614  L 388.574617 33.206149  L 389.889581 33.895622  L 389.939099 33.922104  L 391.30358 34.675389  L 392.001327 35.072629  L 392.668062 35.45996  L 393.987395 36.249636  L 394.032544 36.277222  L 395.397025 37.135457  L 395.847115 37.426644  L 396.761507 38.030799  L 397.605089 38.603651  L 398.125989 38.965069  L 399.270538 39.780658  L 399.490471 39.940862  L 400.850579 40.957666  L 400.854952 40.96101  L 402.219434 42.031016  L 402.348394 42.134673  L 403.583916 43.150869  L 403.774781 43.311681  L 404.948398 44.324047  L 405.134824 44.488688  L 406.312879 45.554454  L 406.433047 45.665695  L 407.673485 46.842703  L 407.677361 46.846475  L 408.856122 48.01971  L 409.041843 48.209425  L 409.98734 49.196718  L 410.406324 49.646048  L 411.070421 50.373725  L 411.770806 51.162483  L 412.108373 51.550732  L 413.103308 52.72774  L 413.135288 52.766685  L 414.050744 53.904747  L 414.49977 54.479876  L 414.960282 55.081754  L 415.833551 56.258762  L 415.864251 56.301476  L 416.663543 57.435769  L 417.228733 58.264579  L 417.461613 58.612777  L 418.222574 59.789784  L 418.593215 60.383542  L 418.950426 60.966791  L 419.645539 62.143799  L 419.957697 62.692692  L 420.308293 63.320806  L 420.939997 64.497814  L 421.322178 65.239573  L 421.542356 65.674821  L 422.112958 66.851828  L 422.65875 68.028836  L 422.68666 68.09189  L 423.170929 69.205843  L 423.658244 70.38285  L 424.051142 71.381758  L 424.119964 71.559858  L 424.550853 72.736865  L 424.957804 73.913873  L 425.340816 75.09088  L 425.415624 75.33609  L 425.694989 76.267887  L 426.024347 77.444895  L 426.330179 78.621902  L 426.612486 79.798909  L 426.780105 80.561289  L 426.869722 80.975917  L 427.10099 82.152924  L 427.309131 83.329932  L 427.494145 84.506939  L 427.656033 85.683946  L 427.794794 86.860954  L 427.910428 88.037961  L 428.002935 89.214969  L 428.072316 90.391976  L 428.118569 91.568983  L 428.141696 92.745991  L 428.141696 93.922998  L 428.118569 95.100005  L 428.072316 96.277013  L 428.002935 97.45402  L 427.910428 98.631028  L 427.794794 99.808035  L 427.656033 100.985042  L 427.494145 102.16205  L 427.309131 103.339057  L 427.10099 104.516065  L 426.869722 105.693072  L 426.780105 106.107699  L 426.612486 106.870079  L 426.330179 108.047087  L 426.024347 109.224094  L 425.694989 110.401101  L 425.415624 111.332899  L 425.340816 111.578109  L 424.957804 112.755116  L 424.550853 113.932124  L 424.119964 115.109131  L 424.051142 115.287231  L 423.658244 116.286138  L 423.170929 117.463146  L 422.68666 118.577099  L 422.65875 118.640153  L 422.112958 119.81716  L 421.542356 120.994168  L 421.322178 121.429415  L 420.939997 122.171175  L 420.308293 123.348183  L 419.957697 123.976297  L 419.645539 124.52519  L 418.950426 125.702197  L 418.593215 126.285447  L 418.222574 126.879205  L 417.461613 128.056212  L 417.228733 128.40441  L 416.663543 129.23322  L 415.864251 130.367513  L 415.833551 130.410227  L 414.960282 131.587234  L 414.49977 132.189113  L 414.050744 132.764242  L 413.135288 133.902304  L 413.103308 133.941249  L 412.108373 135.118256  L 411.770806 135.506505  L 411.070421 136.295264  L 410.406324 137.022941  L 409.98734 137.472271  L 409.041843 138.459564  L 408.856122 138.649279  L 407.677361 139.822514  L 407.673485 139.826286  L 406.433047 141.003293  L 406.312879 141.114535  L 405.134824 142.180301  L 404.948398 142.344942  L 403.774781 143.357308  L 403.583916 143.51812  L 402.348394 144.534315  L 402.219434 144.637972  L 400.854952 145.707979  L 400.850579 145.711323  L 399.490471 146.728126  L 399.270538 146.88833  L 398.125989 147.70392  L 397.605089 148.065338  L 396.761507 148.63819  L 395.847115 149.242345  L 395.397025 149.533532  L 394.032544 150.391766  L 393.987395 150.419352  L 392.668062 151.209028  L 392.001327 151.59636  L 391.30358 151.9936  L 389.939099 152.746885  L 389.889581 152.773367  L 388.574617 153.46284  L 387.613794 153.950375  L 387.210135 154.151258  L 385.845653 154.807666  L 385.157321 155.127382  L 384.481172 155.435514  L 383.11669 156.035121  L 382.480369 156.304389  L 381.752208 156.606815  L 380.387726 157.151726  L 379.527819 157.481397  L 379.023245 157.671323  L 377.658763 158.163526  L 376.294281 158.634329  L 376.221184 158.658404  L 374.9298 159.076137  L 373.565318 159.496496  L 372.407304 159.835411  L 372.200836 159.894778  L 370.836354 160.266465  L 369.471873 160.617502  L 368.107391 160.94789  L 367.823124 161.012419  L 366.742909 161.253401  L 365.378427 161.537506  L 364.013946 161.801318  L 362.649464 162.044837  L 361.765652 162.189426  L 361.284982 162.26673  L 359.9205 162.466222  L 358.556019 162.645766  L 357.191537 162.80536  L 355.827055 162.945005  L 354.462574 163.064701  L 353.098092 163.164447  L 351.73361 163.244244  L 350.369128 163.304092  L 349.004647 163.343991  L 347.640165 163.36394  L 346.275683 163.36394  L 344.911201 163.343991  L 343.54672 163.304092  L 342.182238 163.244244  L 340.817756 163.164447  L 339.453275 163.064701  L 338.088793 162.945005  L 336.724311 162.80536  L 335.359829 162.645766  L 333.995348 162.466222  L 332.630866 162.26673  z " clip-path="url(#tut_branching_transcritical-pd01588a5eb)" fill="none" stroke="#17365d" stroke-width="1.05" />
+   </g>
+   <g id="tut_branching_transcritical-patch_8">
+    <path d="M 259.276328 168.968989  L 259.276328 17.7  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-patch_9">
+    <path d="M 259.276328 168.968989  L 434.63952 168.968989  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="tut_branching_transcritical-text_31">
+    <g transform="translate(259.276328 11.7) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="tut_branching_transcritical-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-49" d="M 1222 781  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1498 4134 1190 4128 947 4128  C 730 4128 422 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 410 -6 717 0 954 0  C 1178 0 1491 -6 1779 -13  C 1818 26 1818 160 1779 198  C 1331 218 1222 250 1222 781  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-7a" d="M 454 2810  C 435 2810 416 2784 416 2771  C 410 2483 378 2259 320 1946  C 371 1920 454 1907 531 1926  C 659 2394 858 2502 1050 2509  L 1869 2528  C 1434 1798 794 877 294 205  C 237 128 237 109 237 77  C 237 32 288 0 384 0  L 2381 -19  C 2458 198 2541 531 2586 851  C 2541 870 2470 890 2394 890  L 2304 704  C 2138 365 2010 224 1677 218  L 826 218  C 1299 819 1965 1824 2362 2477  C 2458 2637 2477 2688 2477 2714  C 2477 2739 2445 2758 2400 2758  C 2368 2758 2189 2746 2003 2746  L 832 2746  C 621 2746 544 2771 454 2810  z " transform="scale(0.015625)" />
+      <path id="tut_branching_transcritical-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-28" transform="translate(0 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-62" transform="translate(29.799988 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-29" transform="translate(79.099976 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(108.899963 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(133.899948 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-49" transform="translate(158.899933 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(188.59993 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6f" transform="translate(227.599915 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6c" transform="translate(277.999908 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(304.399902 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(350.099899 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(381.69989 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-64" transform="translate(426.399887 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(476.999878 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-7a" transform="translate(501.999863 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(544.399857 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(589.099854 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-6f" transform="translate(626.29985 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(676.699844 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineOI-75" transform="translate(701.699829 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-32" transform="translate(757.385497 31.3) scale(0.7)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-2b" transform="translate(807.790796 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineOI-70" transform="translate(878.450779 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-32" transform="translate(931.6627 31.3) scale(0.7)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(982.067999 0.565625)" />
+     <use xlink:href="#tut_branching_transcritical-LinLibertineO-30" transform="translate(1052.727981 0.565625)" />
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-legend_2">
+    <g id="tut_branching_transcritical-PathCollection_3">
+     <defs>
+      <path id="tut_branching_transcritical-m7dcaba9aaa" d="M -3.535534 3.535534  L 3.535534 -3.535534  M -3.535534 -3.535534  L 3.535534 3.535534  " stroke-width="2" />
+     </defs>
+     <g>
+      <use xlink:href="#tut_branching_transcritical-m7dcaba9aaa" x="312.682924" y="217.580176" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="2" />
+     </g>
+    </g>
+    <g id="tut_branching_transcritical-text_32">
+     <g transform="translate(326.182924 219.548926) scale(0.075 -0.075)" fill="#1c1c1c">
+      <defs>
+       <path id="tut_branching_transcritical-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-49" transform="translate(0 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-73" transform="translate(29.699997 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6f" transform="translate(68.699982 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6c" transform="translate(119.099976 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-61" transform="translate(145.499969 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-74" transform="translate(191.199966 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(222.799957 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-64" transform="translate(267.499954 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(318.099945 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-7a" transform="translate(343.09993 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-65" transform="translate(385.499924 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-72" transform="translate(430.199921 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-6f" transform="translate(467.399918 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-20" transform="translate(517.799911 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-28" transform="translate(542.799896 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-394" transform="translate(572.599884 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-3d" transform="translate(651.859872 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-2212" transform="translate(722.519855 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-34" transform="translate(777.519839 0.203125)" />
+      <use xlink:href="#tut_branching_transcritical-LinLibertineO-29" transform="translate(824.019824 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="tut_branching_transcritical-PathCollection_4">
+    <g clip-path="url(#tut_branching_transcritical-pd01588a5eb)">
+     <use xlink:href="#tut_branching_transcritical-m7dcaba9aaa" x="346.957924" y="93.334494" fill="#8e2a3f" stroke="#8e2a3f" stroke-width="2" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="tut_branching_transcritical-p0fcdd62899">
+   <rect x="41.476328" y="17.7" width="175.363192" height="151.268989" />
+  </clipPath>
+  <clipPath id="tut_branching_transcritical-pd01588a5eb">
+   <rect x="259.276328" y="17.7" width="175.363192" height="151.268989" />
+  </clipPath>
+ </defs>
+</svg>

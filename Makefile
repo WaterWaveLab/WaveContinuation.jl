@@ -19,8 +19,10 @@ tutorials:
 	$(JULIA) --startup-file=no --project=. docs/examples/tut_waves.jl
 measure:
 	$(JULIA) --startup-file=no --project=. docs/measure.jl
+	$(JULIA) --startup-file=no --project=. docs/measure_tutorials.jl
 	$(MAKE) figures
 figures:
 	$(PYTHON) -B docs/plots/draw.py
+	$(PYTHON) -B docs/plots/draw_tutorials.py
 test:
 	$(JULIA) --startup-file=no --project=test test/runtests.jl

@@ -11,6 +11,8 @@ Start at ``(u,p)=(1,1)`` on ``p=u^2`` and decrease the load. At the origin the d
 
 [tut_folds-1](@example)
 
+[Left: pseudo-arclength tangent step and orthogonal correction plane rounding the quadratic fold of p = u². Right: adaptive Moore–Penrose continuation tracing both folds of the cubic S-curve.](@drawing:tut_folds_geometry)
+
 The endpoint has negative state. This checks that the computation went through the turn. At the origin the Euclidean unit tangent has state component of magnitude one, so differentiating the parabola twice gives ``p''=2`` with respect to arclength. The curvature test distinguishes this quadratic turn from a flat stationary point. See [Keller1986](@cite), pp. 66–70, for the continuation plane.
 
 ## Cross two turns with a moving correction plane
@@ -18,6 +20,8 @@ The endpoint has negative state. This checks that the computation went through t
 For ``p=u^3-u``, predict the loads at ``u=\pm 1/\sqrt{3}``. Starting on the right, the first turn is a minimum and the second a maximum. Keep the initial orientation as the load reverses.
 
 [tut_folds-2](@example)
+
+[Animated Moore–Penrose traversal around both folds of the cubic S-curve alongside the one-dimensional Bratu profile u(x) crossing its critical fold at λ_c = 3.512 onto the upper unstable arm.](@animation:tut_folds_anim)
 
 The Moore–Penrose correction removes the component along the current tangent at each iteration. The controller also measures the change in tangent direction. The computed loads test the geometry independently of the spacing of the points. See [Allgower2003](@cite), pp. 19–22 and 45–49.
 
@@ -34,6 +38,8 @@ Rounding the multiplier to one makes the subtraction ``1-y`` vanish. Doolittle e
 Now solve ``u''+\lambda\exp(u)=0`` on the unit interval with zero endpoint values. On 32 equal intervals there are 31 interior unknowns. The centred second difference gives a tridiagonal state derivative and the load column is ``\exp(u)``. Follow the branch from zero load and refine the turn with two different defining systems.
 
 [tut_folds-4](@example)
+
+[Left: Float32 state and backward errors at a near-singular fold pivot showing complete loss of digits in Doolittle and Crout elimination and machine-precision recovery in mixed elimination BEM. Right: Bratu fold branches on 32 and 64 intervals converging at second order to Boyd's continuum limit.](@drawing:tut_folds_bratu_bem)
 
 The minimal system adds one scalar singularity test. The formulation of [Moore1980](@cite) also solves for a normalized null vector. Agreement checks the location on this grid. Both methods still use the same approximation to the second derivative.
 

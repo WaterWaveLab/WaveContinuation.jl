@@ -11,11 +11,15 @@ Each tutorial below centres on one concrete mathematical and numerical decision 
 
 #example("tut_folds-1")
 
+#drawing("tut_folds_geometry",placement:none,width:98%,caption:[Left: pseudo-arclength tangent step and orthogonal correction plane rounding the quadratic fold of $p = u^2$. Right: adaptive Moore–Penrose continuation tracing both folds of the cubic S-curve.]) <fig-tut_folds_geometry>
+
 With #name("PALC") and the default #name("BEMBordered") solver, the branch rounds the origin cleanly and #name("locate_fold") recovers $p^* = 0$ and curvature $|p''| = 2$ to machine precision, following @Keller1986, pp. 66–68, and @Govaerts2000, Section 4.1.2. See @palc and @singularities for the tangent and minimal-bordered fold equations.
 
 *Trace two folds on a cubic S-curve.* Next take $u^3 - u - p = 0$. Differentiating gives $3 u^2 - 1 = 0$, so exact folds sit at $u^* = plus.minus 1 / sqrt(3)$ and $p^* = minus.plus 2 / (3 sqrt(3)) approx minus.plus 0.3849001795$. Starting from the upper branch at $u = 1.3$ and walking downward forces the solver around both turns in sequence.
 
 #example("tut_folds-2")
+
+#animation("tut_folds_anim",placement:none,width:98%,caption:[Four stages of the Bratu profile $u(x)$ crossing the critical fold at $lambda_c = 3.512$ from the lower arm onto the upper unstable arm, paired with the animated Moore–Penrose S-curve traversal on the online tutorial page.]) <fig-tut_folds_anim>
 
 Adaptive Moore–Penrose continuation with #name("AllgowerGeorgController") locates both folds to ten digits in 32 stored branch points (31 continuation steps) and 126 bordered factorizations, verifying @Allgower2003, Sections 3.2–3.3 and Chapter 6.
 
@@ -28,6 +32,8 @@ Doolittle block elimination (`BEDBordered`) and Crout block elimination (`BECBor
 *Recover and cross-check the Bratu PDE fold.* Discretize the one-dimensional Bratu boundary-value problem $u'' + lambda e^u = 0$ on $[0, 1]$ with $u(0) = u(1) = 0$ on $N = 32$ intervals, continue around the fold with #name("PALC"), and refine the fold independently using both `:minimal_bordered` and `:moore_spence` (@Moore1980, p. 569, Eq. (2.1); @Govaerts2000, Section 4.1.2).
 
 #example("tut_folds-4")
+
+#drawing("tut_folds_bratu_bem",placement:none,width:98%,caption:[Left: `Float32` state and backward errors at a near-singular fold pivot showing complete digit loss in Doolittle and Crout block elimination and machine-precision recovery in mixed elimination (`BEMBordered`). Right: Bratu fold branches on $32$ and $64$ intervals converging at second order to Boyd's continuum limit.]) <fig-tut_folds_bratu_bem>
 
 Both refinement systems agree to all twelve printed digits at $lambda_c (32) = 3.512044932444$ and centre value $u(1/2) = 1.186516441396$.
 
@@ -52,6 +58,8 @@ The single order-16 Taylor arc advances by $a_"end" = 0.242028$ with endpoint re
 
 #example("tut_anm-2")
 
+#animation("tut_anm_anim",placement:none,width:98%,caption:[Four stages along the cubic S-curve comparing cumulative matrix factorizations of order-$20$ asymptotic numerical arcs against fixed-step pseudo-arclength continuation ($16$ arcs and $32$ factorizations versus $103$ steps and $329$ factorizations; animated on the online tutorial page).]) <fig-tut_anm_anim>
+
 Asymptotic continuation completes the full S-curve in 16 arcs (32 factorizations including endpoint polish), whereas fixed-cap pseudo-arclength continuation takes 103 steps and 329 factorizations, a tenfold factorization reduction. See @anm and @fig-anm_pade_arc (which uses metric $"diag"(1, 0.2)$ without endpoint polish to achieve 9 factorizations).
 
 *Break a Taylor arc near a real pole and recover with vector Padé.* Construct a four-component degree-5 vector series whose first component is the geometric series $sum_(k = 1)^5 a^k$ approximating $a / (1 - a)$ (exact value $9.0$ at $a = 0.9$, real pole at $a = 1$). Truncated at degree 5, the Taylor polynomial gives only $3.6856$ at $a = 0.9$, whereas #name("vector_pade") (@Najah1998, pp. 47–48; @Elhage-Hussein2000, pp. 6997–6998; @thm-vector-pade) and #name("pade_roots") detect the real pole at $a = 1.0$ and reproduce $9.0$ to full precision.
@@ -64,11 +72,15 @@ Always verify `fit.valid` and keep every evaluation strictly inside the nearest 
 
 #example("tut_anm-4")
 
+#drawing("tut_anm_pade_pole",placement:none,width:98%,caption:[Left: degree-$5$ Taylor truncation breaking down near the real pole $a = 1$ while the common-denominator vector Padé approximant reproduces $a / (1 - a)$ exactly. Right: corrected Vannucci fold indicator crossing zero at the parabola fold, contrasted with the zero-slope error of the uncorrected formula.]) <fig-tut_anm_pade_pole>
+
 The corrected indicator starts at $mu_0 = 1.0$ with exact nonzero first-order slope $mu_1 = u_1 / u_0 = -9.805807$ and crosses zero at $a^* = 0.100019$, landing squarely on the fold $(u^*, p^*) = (0, 0)$.
 
 *Handle non-polynomial PDEs natively without quadratic recasting.* Apply #name("ANM") (`order = 16`, `tol = 1e-7`, with endpoint polish) directly to the exponential Bratu residual $u'' + lambda e^u = 0$ on $N = 32$ intervals; #name("ContinuationJet") differentiates `exp(u)` natively through exact Cauchy-product recurrences (@Hairer1993a, pp. 48–49; @thm-jet-anm).
 
 #example("tut_anm-5")
+
+#drawing("tut_anm_bratu_jet",placement:none,width:98%,caption:[Left: fourteen continuous order-$16$ asymptotic numerical arcs traversing the non-polynomial exponential Bratu fold without manual quadratic recasting. Right: decay of native Cauchy-product Taylor coefficient norms across three arcs.]) <fig-tut_anm_bratu_jet>
 
 Native jet differentiation recovers the identical discrete fold $lambda_c (32) = 3.512044932444$ in 14 arcs (28 factorizations at order 16, compared with 14 factorizations at order 20 in @palc) with zero hand recasting.
 
@@ -93,17 +105,23 @@ Both switched branches stay on $u = p$ to better than $10^(-10)$, reaching oppos
 
 #example("tut_branching-3")
 
+#drawing("tut_branching_transcritical",placement:none,width:98%,caption:[Left: transcritical crossing showing the primary line, both algebraically switched arms of $u = p$, and why a purely perpendicular predictor misses the branch. Right: level contours of $u^2 + p^2$ showing the isolated zero with negative projected-Hessian discriminant where branch switching is refused.]) <fig-tut_branching_transcritical>
+
 Because $Delta lt.eq.slant 0$, #name("locate_branch_point") marks `bp.diagnostics.is_simple_bp == false` and #name("switch_branch") raises `ArgumentError` instead of fabricating a nonexistent branch (@thm-branch-cone).
 
 *Compare plain continuation against deflated continuation on an isola.* Consider the factored problem $(u - 0.1 p) ((u - 2)^2 + (p - 1)^2 - 1 / 4) = 0$. Its analytic factorization proves that the circular isola centred at $(u, p) = (2, 1)$ of radius $1 / 2$ is strictly disconnected from the primary line $u = 0.1 p$. Local continuation from $(0, 0)$ traces only the primary line, whereas #name("deflated_continuation") (@Farrell2015; @Farrell2016, p. 4, Algorithm 2.1; @thm-deflation) launched from the single seed `[[0.0]]` across $p in {0, 0.4, 0.8, 1.0, 1.2, 1.6}$ uncovers every coexisting root.
 
 #example("tut_branching-4")
 
+#drawing("tut_branching_deflation",placement:none,width:98%,caption:[Left: original and deflated residuals at $p = 1$ illustrating how the shifted rank-one deflation pole repels Newton from $u_1 = 0.1$ toward the detached isola roots at $1.5$ and $2.5$. Right: number of coexisting roots found by plain continuation versus deflated continuation across $p$.]) <fig-tut_branching_deflation>
+
 At $p = 1.0$, deflation uncovers all three coexisting roots $u in {0.1, 1.5, 2.5}$, locating the detached family cleanly (@fig-branching_isola).
 
 *Hand off a discovered root to pseudo-arclength continuation.* Seed #name("PALC") directly from the largest deflated root `[maximum(br_roots_p1)]` at $p = 1.0$ and trace the closed circular loop around its exact left and right folds at $p = 0.5$ and $p = 1.5$.
 
 #example("tut_branching-5")
+
+#animation("tut_branching_anim",placement:none,width:98%,caption:[Four stages of global bifurcation discovery: deflated continuation locates the detached circular isola roots away from the primary line $u = 0.1 p$, and pseudo-arclength continuation then closes the full loop between folds at $p = 0.5$ and $p = 1.5$ (animated on the online tutorial page).]) <fig-tut_branching_anim>
 
 Combining deflation for global discovery with pseudo-arclength continuation for smooth branch tracing recovers the complete bifurcation diagram cleanly.
 
@@ -128,17 +146,23 @@ The artificial unfolding parameter remains identically zero ($|alpha| = 0.0$) at
 
 #example("tut_waves-3")
 
+#drawing("tut_waves_whitham",placement:none,width:98%,caption:[Left: Whitham periodic wave speed under the zero-Bernoulli convention versus the zero-mean frame showing distinct turning heights. Right: squared norm $V_2$ confirming the strict ordering of the three turning points from speed minimum to norm maximum to zero-mean speed maximum.]) <fig-tut_waves_whitham>
+
 On 96 modes, #name("folds") refines the $B = 0$ speed minimum to $H = 0.6495$, $c = 0.76623$, while the first bracket endpoints of #name("turning_points") place the $V_2$ maximum near $H = 0.6656$ and the zero-mean $tilde(c)$ maximum near $H = 0.7087$ (compare the refined 128-mode and 1,024-mode values in @symmetries and @fig-whitham_stokes_waves).
 
 *Continue deep-water Babenko–Stokes waves and test $d E = c d I$.* Discretize @eq-babenko-stokes (@Babenko1987a; @Stokes1847; @Deconinck2024) on $M = 56$ cosine modes, register `:energy`, `:momentum`, and a `:boundary` monitor at steepness $H / L = 0.095$, continue from a small-amplitude seed, and evaluate #name("energy_momentum_ratio") across the interior samples `3:(end - 1)` (@Longuet-Higgins1974a; @thm-lh).
 
 #example("tut_waves-4")
 
+#animation("tut_waves_anim",placement:none,width:98%,caption:[Four deep-water Babenko–Stokes waves along the continuation branch from gentle swell up to steepness $H / L = 0.095$, showing crest sharpening and trough flattening (animated on the online tutorial page).]) <fig-tut_waves_anim>
+
 The branch reaches $H / L = 0.095$ at speed $c = 1.045533$, and the finite-difference ratio `dEdI` matches $c$ to $4.75 times 10^(-4)$ on the interior samples `3:(end - 1)` (the smaller error #number("stokesMaxRatioErr") in @symmetries differentiates the discrete energy and impulse directly along the stored continuation tangent rather than by finite differences between branch points).
 
 *Verify the physical Bernoulli head and spectral tail decay.* Independently evaluate the physical surface velocity squared plus hydrostatic head across all collocation points on the final steep Stokes profile and inspect the highest retained Fourier mode $|w_M|$.
 
 #example("tut_waves-5")
+
+#drawing("tut_waves_bernoulli",placement:none,width:98%,caption:[Left: physical Bernoulli head variation across collocation nodes on the final steep Babenko–Stokes wave (spread $1.13 times 10^(-8)$). Right: exponential decay of all $56$ retained Fourier cosine amplitudes down to $5.71 times 10^(-11)$.]) <fig-tut_waves_bernoulli>
 
 The Bernoulli head stays constant across the free surface to $1.13 times 10^(-8)$ while the highest retained cosine amplitude drops to $5.71 times 10^(-11)$, confirming both physical accuracy and spectral resolution.
 

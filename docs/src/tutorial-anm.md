@@ -19,6 +19,8 @@ Follow the cubic ``p=u^3-u`` with both methods. The asymptotic numerical method 
 
 [tut_anm-2](@example)
 
+[Animated comparison on the cubic S-curve showing order-20 asymptotic numerical continuation sweeping across both folds in 16 arcs (32 factorizations) against fixed-cap pseudo-arclength continuation needing 103 steps (329 factorizations).](@animation:tut_anm_anim)
+
 Both folds lie inside the computed path. The counts include the cost of polishing and depend on the stopping rules. To compare equal endpoints, use the [separate fixed-section experiment](anm.md). A factorization count measures only part of the work, especially when the residual is expensive to expand.
 
 ## Push a polynomial towards a pole
@@ -35,6 +37,8 @@ Return to the parabola, starting at ``u_0=0.1`` and moving towards the origin. T
 
 [tut_anm-4](@example)
 
+[Left: degree-5 Taylor truncation breaking down near the real pole a = 1 while the common-denominator vector Padé approximant reproduces a / (1 − a) exactly. Right: corrected Vannucci fold indicator crossing zero at the parabola fold, contrasted with the zero-slope error of the uncorrected formula.](@drawing:tut_anm_pade_pole)
+
 The first-order equation printed in [Vannucci1998](@cite), p. 1372, Eq. (31), omits the change of tangent stiffness acting on the initial response. Omitting it here would give zero slope. The assertion checks the corrected coefficient before testing the location of the zero. See [anm](@manual) for coefficient matching and [singularities](singularities.md) for classifying the event.
 
 ## Test a non-polynomial residual
@@ -42,5 +46,7 @@ The first-order equation printed in [Vannucci1998](@cite), p. 1372, Eq. (31), om
 Use the exponential in the Bratu equation directly. The residual must accept Taylor coefficients throughout the calculation. Converting an intermediate value to `Float64` can discard its dependence on the arc coordinate.
 
 [tut_anm-5](@example)
+
+[Left: fourteen continuous order-16 asymptotic numerical arcs traversing the non-polynomial exponential Bratu fold without manual quadratic recasting. Right: decay of native Cauchy-product Taylor coefficient norms across three arcs.](@drawing:tut_anm_bratu_jet)
 
 Compare this load with the 32-interval result in [the fold tutorial](tutorial-folds.md). The analytic continuum load from [Boyd2003a](@cite) is a separate grid check. For a new problem, vary the order with the grid and coordinate scales fixed, compare the same endpoint and monitor the residual inside each arc. If an event offers two directions, move on to [branch switching](tutorial-branching.md).
