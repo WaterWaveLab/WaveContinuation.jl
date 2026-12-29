@@ -1,0 +1,32 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaveContinuation.jl
+
+> Pure-Julia numerical continuation for nonlinear water waves and PDE equilibria (`WaterWaveBase` and `LinearAlgebra` only): backward-stable bordered solvers (Direct, BED, BEC, BEM/BEMW, and preconditioned Krylov GMRES), staged pseudo-arclength and Moore–Penrose continuation, high-order asymptotic numerical continuation with simultaneous vector Padé approximants, fold and simple branch-point refinement with algebraic branch switching, rank-one operator deflation for disconnected families, and continuous symmetry freezing with Hamiltonian unfolding across `Float32`, `Float64`, `Double64`, and `BigFloat`.
+
+Use Julia 1.10 or later with `WaveContinuation` in the active environment. All state vectors, parameters, and tolerances preserve the caller's units and floating-point precision.
+
+```julia
+using WaveContinuation
+scurve = ZeroProblem(
+    (u, p) -> [u[1]^3 - u[1] - p];
+    jacobian = (u, p) -> (reshape([3 * u[1]^2 - 1], 1, 1), [-1.0]),
+)
+br = continue_branch(
+    scurve, [1.3], 1.3^3 - 1.3,
+    ANM(; order = 20, tol = 1e-8, max_arcs = 16, direction = -1,
+        parameter_bounds = (-1.5, 1.5)),
+)
+@assert length(folds(br)) == 2
+```
+
+Key conventions: `ZeroProblem` stages residuals, analytical or finite-difference Jacobians, directional derivatives, adjoints, monitors (`:boundary`, `:terminal`, `:special`), symmetry slices (`SymmetryFreezer`, using the moving-frame sign `F(v, p) - c T(v) = 0`), and conservative unfoldings (`HamiltonianUnfolding`). Mixed block elimination (`BEMBordered`) is the default bordered solver because `BEDBordered` and `BECBordered` suffer catastrophic cancellation near folds in low precision. High-order `ANM` differentiates analytic residuals that accept generic Julia `Number` arithmetic natively via `ContinuationJet` without manual quadratic recasting, and extends each arc beyond its Taylor convergence radius while stopping safely before the nearest forward real pole via `vector_pade` and `pade_roots`. Use `locate_fold`, `locate_branch_point`, `branch_directions(bp)`, and `switch_branch` at singularities, `deflated_newton` and `deflated_continuation(prob, seeds, p_grid)` for disconnected branches, and `turning_points` together with `energy_momentum_ratio` (`r.dEdI`, `r.dEds`, `r.dIds`) to check variational wave laws.
+
+## Documentation
+
+- [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaveContinuation.jl/main/README.md): Install the library and run the first continuation examples.
+- [Conventions and tests](https://raw.githubusercontent.com/WaterWaveLab/WaveContinuation.jl/main/AGENTS.md): Mathematical conventions, precision rules, and verification commands.
+- [Agent guide](https://raw.githubusercontent.com/WaterWaveLab/WaveContinuation.jl/main/docs/agent/SKILL.md): Concise recipes for folds, ANM, deflation, symmetry freezing, and wave checks.
+- [Validation targets](https://raw.githubusercontent.com/WaterWaveLab/WaveContinuation.jl/main/VALIDATION.md): Reproducible numerical benchmarks and literature targets.
+- [Online manual and pages](https://waterwavelab.org/docs/WaveContinuation/): Searchable pages, four five-act tutorials, canonical model catalogue, plain-text twins, and Typst PDF manual (when working in a local checkout with built documentation, see `docs/build/llms.txt` and `docs/build/*.md`).
+- [Module](https://raw.githubusercontent.com/WaterWaveLab/WaveContinuation.jl/main/src/WaveContinuation.jl): Public exports and module help.

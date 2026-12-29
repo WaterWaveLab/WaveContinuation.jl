@@ -1,0 +1,805 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 430.391507 220.58625" role="img" aria-label="The Taylor and Padé residuals are measured along the same tangent. The Taylor radius is 0.5. The Padé arc reaches 0.95 and stops before the pole at 1. The cubic branch takes 9 ANM arcs or 94 PALC steps." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="anm_pade_arc-figure_1">
+  <g id="anm_pade_arc-patch_1">
+   <path d="M 0 220.58625  L 430.391507 220.58625  L 430.391507 0  L 0 0  L 0 220.58625  z " fill="none" />
+  </g>
+  <g id="anm_pade_arc-axes_1">
+   <g id="anm_pade_arc-patch_2">
+    <path d="M 41.17 189.13  L 212.749464 189.13  L 212.749464 41.07  L 41.17 41.07  L 41.17 189.13  z " fill="none" />
+   </g>
+   <g id="anm_pade_arc-matplotlib.axis_1">
+    <g id="anm_pade_arc-xtick_1">
+     <g id="anm_pade_arc-line2d_1">
+      <defs>
+       <path id="anm_pade_arc-m3d8429c271" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="45.178866" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_1">
+      <g transform="translate(38.698866 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+        <path id="anm_pade_arc-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_2">
+     <g id="anm_pade_arc-line2d_2">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="85.267526" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_2">
+      <g transform="translate(78.787526 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+        <path id="anm_pade_arc-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-32" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-35" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_3">
+     <g id="anm_pade_arc-line2d_3">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="125.356185" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_3">
+      <g transform="translate(118.876185 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(114.999954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_4">
+     <g id="anm_pade_arc-line2d_4">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="165.444845" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_4">
+      <g transform="translate(158.964845 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-37" d="M 1088 3424  L 2234 3424  C 1734 2182 1229 934 794 -38  L 845 -83  L 1280 -64  C 1645 1024 1997 2086 2714 3834  L 2611 3910  C 2502 3878 2362 3840 2118 3840  L 800 3840  C 582 3840 595 3904 480 3930  C 461 3930 454 3930 454 3910  C 448 3603 378 3219 326 2886  C 390 2861 461 2854 531 2867  C 672 3379 883 3424 1088 3424  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(0 0.59375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(46.499985 0.59375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-37" transform="translate(68.499969 0.59375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-35" transform="translate(114.999954 0.59375)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_5">
+     <g id="anm_pade_arc-line2d_5">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="205.533505" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_5">
+      <g transform="translate(199.053505 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(68.499969 0)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(114.999954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_6">
+     <g transform="translate(86.504732 213.38625) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-54" d="M 2240 781  L 2240 3226  C 2240 3635 2304 3878 2534 3878  L 2675 3878  C 3155 3878 3456 3712 3565 3219  C 3635 3219 3725 3226 3782 3251  C 3738 3546 3706 3872 3699 4160  C 3699 4166 3686 4179 3680 4179  C 3462 4160 2752 4128 2246 4128  L 1696 4128  C 1203 4128 448 4160 205 4179  C 192 4179 179 4166 179 4160  C 154 3872 90 3539 19 3232  C 83 3206 160 3200 237 3200  C 365 3712 659 3878 1082 3878  L 1395 3878  C 1632 3878 1696 3635 1696 3245  L 1696 781  C 1696 250 1587 218 1075 198  C 1037 160 1037 26 1075 -13  C 1389 -6 1709 0 1971 0  C 2214 0 2541 -6 2861 -13  C 2899 26 2899 160 2861 198  C 2349 218 2240 250 2240 781  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-20" transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineOI-61" d="M 2624 2771  C 2451 2790 2368 2810 2112 2810  C 1427 2810 499 1805 499 800  C 499 442 582 -64 1120 -64  C 1459 -64 1818 288 2202 858  L 2214 845  L 2131 576  C 2086 429 2067 301 2067 224  C 2067 102 2112 -64 2330 -64  C 2726 -64 2982 192 3149 557  C 3110 608 3085 659 3002 659  C 2829 422 2707 320 2643 320  C 2624 320 2566 333 2566 410  C 2566 467 2605 646 2630 768  L 3072 2758  C 2918 2758 2752 2739 2624 2771  z M 2304 1402  C 1990 826 1498 288 1293 288  C 1075 288 1011 544 1011 902  C 1011 1581 1542 2611 2131 2611  C 2266 2611 2406 2566 2528 2490  C 2528 2490 2464 1811 2304 1402  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-54" transform="translate(0 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(59.699997 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(105.399994 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-67" transform="translate(159.599991 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(209.599976 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(254.299973 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(308.499969 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(340.09996 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-63" transform="translate(365.099945 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(407.899933 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(458.299927 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(508.699921 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(545.899918 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(596.499908 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(623.599899 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(677.799896 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(723.499893 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(755.099884 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(799.799881 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(824.799866 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineOI-61" transform="translate(849.79985 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="anm_pade_arc-matplotlib.axis_2">
+    <g id="anm_pade_arc-ytick_1">
+     <g id="anm_pade_arc-line2d_6">
+      <defs>
+       <path id="anm_pade_arc-m99c424ef64" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="41.17" y="184.076935" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_7">
+      <g transform="translate(18.67 186.86881) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="anm_pade_arc-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-32" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-34" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_2">
+     <g id="anm_pade_arc-line2d_7">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="41.17" y="153.758547" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_8">
+      <g transform="translate(18.67 156.550422) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-38" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_3">
+     <g id="anm_pade_arc-line2d_8">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="41.17" y="123.440159" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_9">
+      <g transform="translate(18.67 126.232034) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(93.75411 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(132.254099 30.3) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-32" transform="translate(164.804089 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_4">
+     <g id="anm_pade_arc-line2d_9">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="41.17" y="93.121771" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_10">
+      <g transform="translate(21.31 95.913646) scale(0.08 -0.08)" fill="#1c1c1c">
+       <defs>
+        <path id="anm_pade_arc-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.06875)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.06875)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(93.75411 30.234375) scale(0.7)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-36" transform="translate(132.254099 30.234375) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_5">
+     <g id="anm_pade_arc-line2d_10">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="41.17" y="62.803383" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_11">
+      <g transform="translate(24.35 65.595258) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.134375)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(93.75411 30.3) scale(0.7)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_12">
+     <g transform="translate(12.563437 140.525) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-52" d="M 1741 3955  C 2131 3955 2592 3814 2592 3059  C 2592 2259 2138 2080 1517 2080  L 1210 2080  L 1210 3546  C 1210 3731 1286 3955 1741 3955  z M 1210 781  L 1210 1862  C 1747 1862 1862 1766 1958 1619  L 2643 506  C 2822 205 3104 -64 3488 -64  C 3584 -64 3693 -51 3757 -19  C 3776 19 3776 83 3750 134  C 3462 134 3302 346 3136 627  L 2330 1971  C 2605 2061 3181 2394 3181 3066  C 3181 3386 3072 3648 2842 3866  C 2534 4154 2138 4173 1734 4173  C 1434 4173 1165 4128 934 4128  C 710 4128 410 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 691 0 941 0  C 1178 0 1485 -6 1766 -13  C 1805 26 1805 160 1766 198  C 1318 218 1210 250 1210 781  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-2016" d="M 1286 -1306  L 1286 5491  L 1037 5491  L 1037 -1306  L 1286 -1306  z M 634 -1306  L 634 5491  L 384 5491  L 384 -1306  L 634 -1306  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineOI-52" d="M 2438 3968  C 2758 3968 3130 3853 3130 3334  C 3130 3251 3123 3162 3104 3059  C 2950 2259 2451 2080 1856 2080  L 1549 2080  L 1862 3674  C 1894 3859 2003 3968 2438 3968  z M 2477 4186  C 2323 4186 1939 4128 1696 4128  C 1453 4128 1210 4134 922 4141  L 902 4128  L 877 3994  C 870 3968 883 3955 909 3955  L 1146 3942  C 1235 3936 1363 3885 1363 3731  C 1363 3712 1363 3693 1363 3674  L 736 461  C 704 282 608 205 346 186  L 186 173  C 154 173 134 154 128 122  L 102 0  L 115 -13  C 403 -6 653 0 896 0  C 1139 0 1389 -6 1677 -13  L 1696 0  L 1715 122  C 1722 154 1702 173 1677 173  L 1517 186  C 1312 198 1222 243 1222 378  C 1222 397 1229 429 1235 461  L 1510 1862  C 2022 1862 2131 1766 2195 1619  L 2630 506  C 2752 205 2963 -64 3334 -64  C 3424 -64 3533 -51 3603 -19  L 3622 134  C 3347 134 3238 352 3130 627  L 2618 1971  C 2899 2061 3514 2394 3648 3066  C 3661 3149 3674 3226 3674 3302  C 3674 3520 3603 3699 3475 3866  C 3238 4154 2861 4186 2477 4186  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-221e" d="M 2291 1542  C 2131 1280 1658 864 1331 864  C 877 864 640 1389 640 1811  C 640 2214 845 2522 1254 2522  C 1645 2522 2125 1869 2291 1542  z M 4403 1498  C 4403 1107 4205 800 3795 800  C 3424 800 2957 1459 2746 1754  C 2912 2016 3373 2451 3699 2451  C 4166 2451 4403 1882 4403 1498  z M 4794 1773  C 4794 2342 4474 2790 3885 2790  C 3379 2790 2899 2304 2598 1939  C 2336 2362 1837 2790 1331 2790  C 659 2790 237 2131 237 1523  C 237 819 691 499 1158 499  C 1632 499 2176 998 2438 1370  C 2726 947 3168 506 3712 506  C 4371 506 4794 1158 4794 1773  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-52" transform="translate(0 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(58.699997 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(103.399994 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(142.399979 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(169.499969 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-75" transform="translate(220.09996 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(273.199951 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(318.899948 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(345.299942 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(370.299927 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-2016" transform="translate(395.299911 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineOI-52" transform="translate(423.099899 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-2016" transform="translate(478.599884 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-221e" transform="translate(507.168231 -12.96875) scale(0.7)" />
+     </g>
+    </g>
+   </g>
+   <g id="anm_pade_arc-patch_3">
+    <path d="M 197.515773 189.13  L 205.533505 189.13  L 205.533505 41.07  L 197.515773 41.07  z " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="#f1ebdd" />
+   </g>
+   <g id="anm_pade_arc-line2d_11">
+    <path d="M 125.356185 189.13  L 125.356185 41.07  " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="none" stroke-dasharray="1,1.65" stroke-dashoffset="0" stroke="#5c6670" />
+   </g>
+   <g id="anm_pade_arc-line2d_12">
+    <path d="M 205.533505 189.13  L 205.533505 41.07  " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="none" stroke-dasharray="1.1,1.815" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.1" />
+   </g>
+   <g id="anm_pade_arc-line2d_13">
+    <path d="M 41.17 98.174836  L 212.749464 98.174836  " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="none" stroke="#c7cdd4" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-line2d_14">
+    <path d="M 45.579753 135.609151  L 45.980639 126.482407  L 46.381526 121.143604  L 47.183299 114.417507  L 47.985072 109.987141  L 48.786845 106.678057  L 49.989505 102.890116  L 51.192165 99.95196  L 52.394825 97.551312  L 53.998371 94.90906  L 55.601918 92.70944  L 57.60635 90.393469  L 59.610783 88.424568  L 62.016103 86.394849  L 64.822309 84.365131  L 67.628515 82.606908  L 70.835608 80.848686  L 74.443588 79.116206  L 78.452454 77.425797  L 83.263093 75.64776  L 88.474618 73.959021  L 94.487917 72.246597  L 101.30299 70.542009  L 108.919835 68.866339  L 117.73934 67.159976  L 127.761505 65.456427  L 138.98633 63.778345  L 151.814701 62.090649  L 166.246618 60.419338  L 182.682969 58.74312  L 197.515773 57.394271  L 197.515773 57.394271  " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+   </g>
+   <g id="anm_pade_arc-line2d_15">
+    <path d="M 45.579753 182.118165  L 46.381526 163.19757  L 46.782412 163.864677  L 47.584186 158.525873  L 48.385959 154.737932  L 49.187732 151.799777  L 50.390392 148.345198  L 51.593052 145.611188  L 52.795711 143.348417  L 54.399258 140.832772  L 56.002804 138.721523  L 58.007237 136.484444  L 60.01167 134.572817  L 62.41699 132.594034  L 65.223196 130.608133  L 68.430289 128.653871  L 72.038268 126.75452  L 76.047134 124.922807  L 80.456887 123.164585  L 85.267526 121.481389  L 90.879938 119.756125  L 97.294124 118.02681  L 104.510082 116.319328  L 112.527814 114.650375  L 121.748206 112.96091  L 132.171258 111.280472  L 144.197855 109.57545  L 157.828 107.877336  L 173.06169 106.207267  L 190.299814 104.542246  L 197.515773 103.903285  L 197.515773 103.903285  " clip-path="url(#anm_pade_arc-p7fcc82de36)" fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-line2d_16">
+    <defs>
+     <path id="anm_pade_arc-mca8e101c11" d="M -2 2  L 2 2  L 2 -2  L -2 -2  z " stroke-width="0.9" stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#anm_pade_arc-p7fcc82de36)">
+     <use xlink:href="#anm_pade_arc-mca8e101c11" x="50.684637" y="101.112991" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.9" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-line2d_17">
+    <defs>
+     <path id="anm_pade_arc-mf86bbb8a05" d="M 0 2.25  C 0.596707 2.25 1.169055 2.012926 1.59099 1.59099  C 2.012926 1.169055 2.25 0.596707 2.25 0  C 2.25 -0.596707 2.012926 -1.169055 1.59099 -1.59099  C 1.169055 -2.012926 0.596707 -2.25 0 -2.25  C -0.596707 -2.25 -1.169055 -2.012926 -1.59099 -1.59099  C -2.012926 -1.169055 -2.25 -0.596707 -2.25 0  C -2.25 0.596707 -2.012926 1.169055 -1.59099 1.59099  C -1.169055 2.012926 -0.596707 2.25 0 2.25  z " stroke-width="0.9" />
+    </defs>
+    <g clip-path="url(#anm_pade_arc-p7fcc82de36)">
+     <use xlink:href="#anm_pade_arc-mf86bbb8a05" x="197.515773" y="103.903285" fill="#ffffff" stroke="#17365d" stroke-width="0.9" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-patch_4">
+    <path d="M 41.17 189.13  L 41.17 41.07  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-patch_5">
+    <path d="M 41.17 189.13  L 212.749464 189.13  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-text_13">
+    <g transform="translate(145.274206 96.164019) scale(0.08 -0.08)" fill="#5c6670">
+     <defs>
+      <path id="anm_pade_arc-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(46.499985 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(93.768329 31.015625) scale(0.7)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-37" transform="translate(132.268318 31.015625) scale(0.7)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(167.01362 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(192.013605 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(218.413599 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6d" transform="translate(245.513589 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(324.513574 0.28125)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(351.613565 0.28125)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-patch_6">
+    <path d="M 105.245258 155.373191  Q 113.789702 150.393436 122.334145 145.413681  " fill="none" stroke="#5c6670" stroke-width="0.75" stroke-linecap="round" />
+   </g>
+   <g id="anm_pade_arc-text_14">
+    <g transform="translate(74.619789 164.315154) scale(0.085 -0.085)" fill="#5c6670">
+     <use xlink:href="#anm_pade_arc-LinLibertineO-52" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(58.699997 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(104.399994 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(154.999985 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-75" transform="translate(182.099976 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(235.199966 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(274.199951 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(299.199936 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(324.199921 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(370.699905 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-35" transform="translate(392.69989 0)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-patch_7">
+    <path d="M 184.143821 169.725786  Q 193.150622 167.257781 202.157423 164.789776  " fill="none" stroke="#8e2a3f" stroke-width="0.75" stroke-linecap="round" />
+   </g>
+   <g id="anm_pade_arc-text_15">
+    <g transform="translate(157.087289 175.942407) scale(0.085 -0.085)" fill="#8e2a3f">
+     <defs>
+      <path id="anm_pade_arc-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#anm_pade_arc-LinLibertineO-50" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(54.099991 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(104.499985 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(130.899979 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(175.599976 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(200.59996 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(225.599945 0)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-patch_8">
+    <path d="M 176.424712 129.570466  Q 185.859306 118.088852 195.2939 106.607237  " fill="none" stroke="#17365d" stroke-width="0.75" stroke-linecap="round" />
+   </g>
+   <g id="anm_pade_arc-text_16">
+    <g transform="translate(154.445484 139.049831) scale(0.085 -0.085)" fill="#17365d">
+     <defs>
+      <path id="anm_pade_arc-LinLibertineO-45" d="M 1798 2310  L 1216 2310  L 1216 3462  C 1216 3744 1293 3872 1638 3872  L 2118 3872  C 2598 3872 2701 3616 2842 3174  C 2918 3162 2989 3174 3053 3206  C 3021 3469 2925 4083 2912 4134  C 2912 4147 2906 4154 2886 4154  C 2778 4134 2726 4128 2573 4128  L 941 4128  C 742 4128 371 4134 115 4141  C 77 4102 77 3968 115 3930  C 563 3910 672 3878 672 3347  L 672 781  C 672 250 563 218 115 198  C 77 160 77 26 115 -13  C 352 -6 736 0 947 0  L 2323 0  C 2630 0 3142 -13 3142 -13  C 3232 307 3328 730 3379 1056  C 3309 1088 3238 1107 3155 1088  C 3027 627 2803 250 2317 250  L 1574 250  C 1306 250 1216 352 1216 653  L 1216 2067  L 1798 2067  C 2342 2067 2362 1920 2381 1632  C 2419 1594 2554 1594 2592 1632  C 2586 1798 2579 1971 2579 2195  C 2579 2374 2586 2592 2592 2746  C 2554 2784 2419 2784 2381 2746  C 2362 2394 2342 2310 1798 2310  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-39" d="M 2144 1869  C 1939 1728 1728 1722 1619 1722  C 992 1722 851 2336 851 2656  C 851 3360 1120 3680 1434 3680  C 1837 3680 2202 3462 2202 2368  C 2202 2221 2182 2048 2144 1869  z M 2086 1632  C 1914 1050 1510 403 659 90  C 659 13 685 -45 736 -77  C 1382 115 1779 384 2138 800  C 2534 1261 2733 1843 2733 2349  C 2733 3648 1997 3904 1504 3904  C 666 3904 320 3091 320 2541  C 320 1990 614 1498 1485 1498  C 1651 1498 1894 1549 2086 1632  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#anm_pade_arc-LinLibertineO-45" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(55.699997 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(109.899994 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(160.499985 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(185.499969 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-30" transform="translate(210.499954 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-2e" transform="translate(256.999939 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-39" transform="translate(278.999924 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-35" transform="translate(325.499908 0)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-text_17">
+    <g transform="translate(41.17 12.07) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="anm_pade_arc-LinLibertineO-28" d="M 282 1613  C 282 1325 307 -154 1638 -1306  C 1702 -1293 1754 -1248 1773 -1197  C 1562 -954 813 -70 813 1613  C 813 3296 1568 4179 1773 4410  C 1747 4474 1709 4518 1638 4525  C 877 3872 282 2803 282 1613  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-29" d="M 1626 1613  C 1626 1901 1600 3379 269 4531  C 205 4518 154 4474 134 4422  C 346 4179 1094 3296 1094 1613  C 1094 -70 339 -954 134 -1184  C 154 -1254 192 -1299 269 -1299  C 1030 -646 1626 422 1626 1613  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-78" d="M 1165 2291  C 1018 2502 1062 2515 1350 2547  C 1389 2586 1389 2720 1350 2758  C 1178 2752 896 2746 704 2746  C 512 2746 320 2752 154 2758  C 115 2720 115 2586 154 2547  C 371 2528 550 2419 730 2157  L 1286 1344  C 1312 1293 1312 1274 1293 1248  L 755 557  C 499 230 358 211 134 198  C 96 160 96 26 134 -13  C 262 -6 403 0 595 0  C 787 0 966 -6 1133 -13  C 1171 26 1171 160 1133 198  C 902 218 845 243 992 454  L 1395 1037  C 1446 1107 1466 1101 1510 1050  L 1882 538  C 2099 230 1997 218 1798 198  C 1760 160 1760 26 1798 -13  C 1990 -6 2202 0 2432 0  C 2675 0 2848 -6 3002 -13  C 3040 26 3040 160 3002 198  C 2707 218 2618 237 2362 602  L 1786 1414  C 1754 1446 1754 1472 1786 1510  L 2323 2195  C 2560 2496 2707 2528 2944 2547  C 2982 2586 2982 2720 2944 2758  C 2816 2752 2669 2746 2477 2746  C 2285 2746 2106 2752 1939 2758  C 1901 2720 1901 2586 1939 2547  C 2170 2522 2246 2496 2093 2285  L 1677 1702  C 1626 1638 1600 1638 1555 1715  L 1165 2291  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#anm_pade_arc-LinLibertineO-28" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(29.799988 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-29" transform="translate(75.499985 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(105.299973 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(130.299957 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-52" transform="translate(155.299942 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(213.999939 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(259.699936 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(291.299927 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(318.399918 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(368.799911 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(422.999908 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(468.699905 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(495.099899 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(520.099884 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-78" transform="translate(564.799881 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(613.799866 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(645.399857 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(690.099854 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(744.29985 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-69" transform="translate(783.299835 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(810.399826 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(860.79982 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(914.999817 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(939.999802 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-66" transform="translate(990.399796 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(1021.39978 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(1046.399765 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6e" transform="translate(1096.799759 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(1150.999756 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(1195.699753 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(1220.699738 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(1266.399734 0)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-63" transform="translate(1303.599731 0)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-legend_1">
+    <g id="anm_pade_arc-line2d_18">
+     <path d="M 76.042857 28.5169  L 82.442857 28.5169  L 88.842857 28.5169  " fill="none" stroke-dasharray="6.5,2.6" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.3" />
+    </g>
+    <g id="anm_pade_arc-text_18">
+     <g transform="translate(92.442857 31.3169) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-54" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(59.699997 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-79" transform="translate(105.399994 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(156.899979 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(183.299973 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(233.699966 0)" />
+     </g>
+    </g>
+    <g id="anm_pade_arc-line2d_19">
+     <path d="M 122.116607 28.5169  L 128.516607 28.5169  L 134.916607 28.5169  " fill="none" stroke="#17365d" stroke-width="1.3" stroke-linecap="square" />
+    </g>
+    <g id="anm_pade_arc-text_19">
+     <g transform="translate(138.516607 31.3169) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-56" d="M 2867 3930  C 3341 3898 3341 3725 3206 3379  L 2195 813  L 2163 813  L 1146 3418  C 998 3795 1037 3885 1472 3930  C 1510 3968 1510 4102 1472 4141  C 1216 4134 928 4128 698 4128  C 461 4128 243 4134 32 4141  C -6 4102 0 3968 38 3930  C 390 3898 435 3789 608 3347  L 1875 70  C 1914 -32 1958 -77 2022 -77  C 2093 -77 2138 -26 2176 70  L 3494 3334  C 3616 3635 3725 3885 4128 3930  C 4166 3968 4166 4102 4128 4141  C 3936 4134 3712 4128 3565 4128  C 3418 4128 3130 4134 2867 4141  C 2829 4102 2829 3968 2867 3930  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-e9" d="M 1728 4294  L 1242 3533  C 1190 3450 1171 3424 1171 3354  C 1171 3309 1216 3270 1261 3270  C 1306 3270 1357 3296 1453 3392  L 2189 4090  L 2170 4160  C 2022 4301 1856 4307 1818 4307  C 1786 4307 1747 4301 1728 4294  z M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-56" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(65.199997 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-63" transform="translate(109.899994 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(152.699982 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(184.299973 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(234.699966 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(271.899963 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-50" transform="translate(296.899948 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(350.999939 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(396.699936 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-e9" transform="translate(447.299927 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="anm_pade_arc-axes_2">
+   <g id="anm_pade_arc-patch_9">
+    <path d="M 253.772043 189.13  L 425.351507 189.13  L 425.351507 41.07  L 253.772043 41.07  L 253.772043 189.13  z " fill="none" />
+   </g>
+   <g id="anm_pade_arc-matplotlib.axis_3">
+    <g id="anm_pade_arc-xtick_6">
+     <g id="anm_pade_arc-line2d_20">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="282.747383" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_20">
+      <g transform="translate(278.667383 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_7">
+     <g id="anm_pade_arc-line2d_21">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="339.561775" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_21">
+      <g transform="translate(337.681775 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-xtick_8">
+     <g id="anm_pade_arc-line2d_22">
+      <g>
+       <use xlink:href="#anm_pade_arc-m3d8429c271" x="396.376167" y="189.13" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_22">
+      <g transform="translate(394.496167 201.21375) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_23">
+     <g transform="translate(325.836775 213.367969) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-53" d="M 2522 4038  C 2150 4090 2170 4211 1542 4211  C 896 4211 326 3782 326 3104  C 326 2426 877 2118 1440 1907  C 1830 1754 2304 1574 2304 954  C 2304 435 2010 166 1504 166  C 902 166 518 435 378 1075  C 301 1101 230 1088 173 1056  C 198 563 224 397 301 83  C 704 83 877 -64 1446 -64  C 1741 -64 2016 6 2240 141  C 2605 371 2842 768 2842 1178  C 2842 1856 2323 2157 1798 2349  C 1421 2496 781 2733 781 3277  C 781 3635 1107 3994 1478 3994  C 2106 3994 2304 3597 2432 3174  C 2496 3162 2579 3168 2637 3213  C 2618 3520 2592 3699 2522 4038  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-53" transform="translate(0 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(48.499985 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(80.099976 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(125.799973 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(157.399963 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(202.09996 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(227.099945 0.203125)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineOI-75" transform="translate(252.09993 0.203125)" />
+     </g>
+    </g>
+   </g>
+   <g id="anm_pade_arc-matplotlib.axis_4">
+    <g id="anm_pade_arc-ytick_6">
+     <g id="anm_pade_arc-line2d_23">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="253.772043" y="163.803947" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_24">
+      <g transform="translate(239.112043 166.595822) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_7">
+     <g id="anm_pade_arc-line2d_24">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="253.772043" y="115.1" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_25">
+      <g transform="translate(243.512043 117.891875) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-ytick_8">
+     <g id="anm_pade_arc-line2d_25">
+      <g>
+       <use xlink:href="#anm_pade_arc-m99c424ef64" x="253.772043" y="66.396053" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="anm_pade_arc-text_26">
+      <g transform="translate(243.512043 69.187928) scale(0.08 -0.08)" fill="#1c1c1c">
+       <use xlink:href="#anm_pade_arc-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_27">
+     <g transform="translate(232.952043 138.455) rotate(-90) scale(0.09 -0.09)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineOI-70" d="M 1702 2586  C 1722 2694 1786 2893 1786 2970  C 1786 3078 1722 3142 1517 3142  C 1274 3142 1274 2861 1222 2618  L 1139 2240  C 819 2010 582 1818 403 1594  C 422 1498 486 1459 602 1459  C 742 1645 883 1760 1062 1907  L 403 -1030  C 365 -1210 269 -1286 64 -1318  L -58 -1338  C -90 -1344 -122 -1350 -122 -1389  L -122 -1510  L -109 -1523  C -109 -1523 326 -1491 557 -1491  C 806 -1491 1242 -1504 1242 -1504  L 1254 -1491  L 1254 -1363  C 1254 -1331 1242 -1318 1216 -1312  L 1094 -1293  C 998 -1280 832 -1248 883 -1030  L 1165 147  C 1261 45 1440 -64 1632 -64  C 2086 -64 2458 186 2739 531  C 3085 954 3258 1389 3258 1850  C 3258 2387 3078 2810 2438 2810  C 2112 2810 1875 2688 1702 2586  z M 2733 1747  C 2733 1434 2605 992 2362 614  C 2189 352 1939 160 1696 160  C 1530 160 1357 243 1222 429  L 1645 2298  C 1805 2400 1990 2515 2234 2515  C 2669 2515 2733 2061 2733 1747  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-50" transform="translate(0 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(54.099991 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(99.799988 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(136.999985 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-6d" transform="translate(182.699982 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(261.699966 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(306.399963 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(337.999954 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(382.699951 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(419.899948 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(444.899933 0.796875)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineOI-70" transform="translate(469.899918 0.796875)" />
+     </g>
+    </g>
+   </g>
+   <g id="anm_pade_arc-line2d_26">
+    <path d="M 260.021626 180.558105  L 261.194783 175.737152  L 262.403997 170.947869  L 263.652171 166.192804  L 264.942598 161.474853  L 266.279045 156.797322  L 267.665843 152.164015  L 269.108014 147.579344  L 270.611435 143.04847  L 272.183046 138.57749  L 273.410871 135.269357  L 274.680185 132.016461  L 275.994569 128.82357  L 277.358116 125.696135  L 278.77554 122.640429  L 280.252301 119.663725  L 281.794787 116.774524  L 283.410533 113.982862  L 285.108525 111.300698  L 286.656761 109.073335  L 288.259864 106.979909  L 289.922154 105.03097  L 291.64844 103.238251  L 293.444071 101.614815  L 295.315008 100.175214  L 297.267889 98.935646  L 299.310086 97.914115  L 301.449764 97.130547  L 305.56227 96.391787  L 309.750504 96.580464  L 314.008694 97.625882  L 318.329718 99.44083  L 322.705119 101.921736  L 327.125183 104.949623  L 331.579087 108.391962  L 336.055127 112.10539  L 340.540996 115.939185  L 342.840908 117.901662  L 345.146216 119.840992  L 347.460801 121.740523  L 349.788702 123.58293  L 352.134188 125.34989  L 354.501852 127.021711  L 356.896705 128.576887  L 359.324313 129.991543  L 361.790956 131.238737  L 363.981443 132.166375  L 366.194646 132.913952  L 368.433449 133.458614  L 370.701033 133.775143  L 373.000938 133.835473  L 375.337141 133.608096  L 377.714147 133.057295  L 380.137114 132.142178  L 382.612014 130.815414  L 384.955273 129.17237  L 387.240877 127.187284  L 389.470282 124.868786  L 391.645084 122.226347  L 393.766973 119.27  L 395.837698 116.010118  L 397.859035 112.457233  L 399.832761 108.621889  L 401.760637 104.514538  L 403.05945 101.540429  L 404.317006 98.498191  L 405.536293 95.392756  L 406.719974 92.228524  L 407.870435 89.009434  L 408.989823 85.73903  L 410.080075 82.420512  L 411.142945 79.056777  L 412.180029 75.650461  L 413.011617 72.829277  L 413.825748 69.988914  L 414.623302 67.130337  L 415.405089 64.254437  L 416.171859 61.362036  L 416.924305 58.453898  L 417.663071 55.53073  L 418.388758 52.593191  L 419.101923 49.641895  " clip-path="url(#anm_pade_arc-pe526957179)" fill="none" stroke="#17365d" stroke-width="1.1" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-patch_10">
+    <path d="M 253.772043 189.13  L 253.772043 41.07  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-patch_11">
+    <path d="M 253.772043 189.13  L 425.351507 189.13  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="anm_pade_arc-line2d_27">
+    <defs>
+     <path id="anm_pade_arc-m071ff7aee0" d="M 0 0.925  C 0.245313 0.925 0.480611 0.827536 0.654074 0.654074  C 0.827536 0.480611 0.925 0.245313 0.925 0  C 0.925 -0.245313 0.827536 -0.480611 0.654074 -0.654074  C 0.480611 -0.827536 0.245313 -0.925 0 -0.925  C -0.245313 -0.925 -0.480611 -0.827536 -0.654074 -0.654074  C -0.827536 -0.480611 -0.925 -0.245313 -0.925 0  C -0.925 0.245313 -0.827536 0.480611 -0.654074 0.654074  C -0.480611 0.827536 -0.245313 0.925 0 0.925  z " stroke-width="0.65" />
+    </defs>
+    <g clip-path="url(#anm_pade_arc-pe526957179)">
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="260.943392" y="176.755658" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="261.887085" y="172.973017" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="262.853924" y="169.211904" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="263.845224" y="165.474251" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="264.862409" y="161.762229" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="265.907022" y="158.078284" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="266.980729" y="154.425186" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="268.085338" y="150.806077" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="269.222801" y="147.224531" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="270.395233" y="143.684627" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="271.604909" y="140.191035" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="272.854282" y="136.749111" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="274.145972" y="133.365012" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="275.482767" y="130.045832" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="276.867604" y="126.799741" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="278.303531" y="123.636157" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="279.793654" y="120.565912" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="281.341047" y="117.601418" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="282.948618" y="114.756815" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="284.618936" y="112.048046" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="286.353984" y="109.492843" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="288.154868" y="107.110518" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="290.021474" y="104.921516" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="291.952122" y="102.946648" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="293.943278" y="101.205969" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="295.989404" y="99.717356" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="298.083039" y="98.494953" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="300.215145" y="97.547744" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="302.375713" y="96.878566" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="304.55452" y="96.483808" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="306.741881" y="96.35385" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="308.929266" y="96.474114" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="311.109682" y="96.826443" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="313.277819" y="97.390545" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="315.429996" y="98.145246" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="317.56399" y="99.069473" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="319.678794" y="100.142915" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="321.774374" y="101.346416" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="323.851445" y="102.662154" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="325.911277" y="104.073671" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="327.955542" y="105.565801" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="329.9862" y="107.124546" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="332.005403" y="108.736911" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="334.01544" y="110.390734" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="336.018683" y="112.074509" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="338.01756" y="113.777205" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="340.014527" y="115.488096" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="342.012054" y="117.196587" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="344.012605" y="118.892044" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="346.018628" y="120.563624" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="348.032526" y="122.200104" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="350.056639" y="123.789701" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="352.093201" y="125.319898" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="354.144285" y="126.777266" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="356.211732" y="128.147295" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="358.297049" y="129.414248" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="360.401274" y="130.561053" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="362.524806" y="131.569273" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="364.667202" y="132.419196" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="366.826934" y="133.090105" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="369.001144" y="133.560782" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="371.185435" y="133.810318" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="373.37373" y="133.819217" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="375.558315" y="133.570765" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="377.730076" y="133.052469" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="379.879002" y="132.257329" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="381.99487" y="131.18464" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="384.068022" y="129.840104" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="386.090071" y="128.235196" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="388.054394" y="126.385942" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="389.956365" y="124.311402" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="391.793316" y="122.032137" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="393.564315" y="119.568912" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="395.269845" y="116.941739" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="396.911448" y="114.169253" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="398.491408" y="111.26839" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="400.012474" y="108.254271" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="401.47765" y="105.140238" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="402.890037" y="101.937967" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="404.252725" y="98.657628" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="405.568718" y="95.30805" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="406.840888" y="91.896898" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="408.071949" y="88.430821" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="409.264446" y="84.915599" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="410.420752" y="81.356263" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="411.543067" y="77.757203" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="412.633431" y="74.12226" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="413.693731" y="70.454804" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="414.725708" y="66.7578" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="415.730973" y="63.033865" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="416.711011" y="59.285317" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="417.667197" y="55.514213" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="418.600802" y="51.722386" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     <use xlink:href="#anm_pade_arc-m071ff7aee0" x="419.101923" y="49.641895" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-text_28">
+    <g transform="translate(253.772043 12.07) scale(0.095 -0.095)" fill="#1c1c1c">
+     <defs>
+      <path id="anm_pade_arc-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-77" d="M 1299 2547  C 1338 2586 1338 2720 1299 2758  C 1107 2752 883 2746 653 2746  C 410 2746 237 2752 70 2758  C 32 2720 32 2586 70 2547  C 371 2515 442 2451 576 2118  L 1414 51  C 1453 -38 1504 -77 1568 -77  C 1626 -77 1677 -38 1722 64  L 2368 1638  L 3027 51  C 3066 -38 3117 -77 3181 -77  C 3238 -77 3290 -38 3328 58  L 4160 2086  C 4269 2342 4378 2528 4704 2547  C 4742 2586 4742 2720 4704 2758  C 4576 2752 4435 2746 4243 2746  C 4051 2746 3782 2752 3590 2758  C 3552 2720 3552 2586 3590 2547  C 4070 2522 4000 2336 3910 2112  L 3379 781  C 3315 621 3290 621 3232 755  L 2682 2157  C 2566 2458 2579 2522 2918 2547  C 2957 2586 2957 2720 2918 2758  C 2726 2752 2470 2746 2278 2746  C 2118 2746 1907 2752 1715 2758  C 1677 2720 1677 2586 1715 2547  C 2016 2515 2086 2330 2202 2048  L 2246 1946  L 1798 813  C 1715 602 1696 589 1613 800  L 1101 2118  C 986 2426 992 2528 1299 2547  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-3d" d="M 2970 1978  C 3053 1978 3142 2125 3142 2189  C 3142 2240 3117 2298 3053 2298  L 544 2298  C 467 2298 384 2176 384 2080  C 384 2029 422 1978 480 1978  L 2970 1978  z M 2970 915  C 3053 915 3142 1062 3142 1126  C 3142 1178 3117 1235 3053 1235  L 544 1235  C 467 1235 384 1114 384 1018  C 384 966 422 915 480 915  L 2970 915  z " transform="scale(0.015625)" />
+      <path id="anm_pade_arc-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#anm_pade_arc-LinLibertineO-28" transform="translate(0 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-62" transform="translate(29.799988 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-29" transform="translate(79.099976 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(108.899963 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(133.899948 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-54" transform="translate(158.899933 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-77" transform="translate(218.59993 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(293.299911 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(343.699905 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-66" transform="translate(368.69989 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(399.699875 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6c" transform="translate(450.099869 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-64" transform="translate(476.499863 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(527.099854 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(566.099838 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-6f" transform="translate(591.099823 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-66" transform="translate(641.499817 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(672.499802 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineOI-70" transform="translate(697.499786 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-3d" transform="translate(762.059778 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineOI-75" transform="translate(832.71976 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-33" transform="translate(888.405428 31.3) scale(0.7)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineO-2212" transform="translate(938.810727 0.565625)" />
+     <use xlink:href="#anm_pade_arc-LinLibertineOI-75" transform="translate(1009.47071 0.565625)" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-line2d_28">
+    <defs>
+     <path id="anm_pade_arc-m9a6651daa5" d="M -2.05 2.05  L 2.05 2.05  L 2.05 -2.05  L -2.05 -2.05  z " stroke-linejoin="miter" />
+    </defs>
+    <g clip-path="url(#anm_pade_arc-pe526957179)">
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="272.183046" y="138.57749" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="285.108525" y="111.300698" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="301.449764" y="97.130547" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="340.540996" y="115.939185" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="361.790956" y="131.238737" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="382.612014" y="130.815414" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="401.760637" y="104.514538" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="412.180029" y="75.650461" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     <use xlink:href="#anm_pade_arc-m9a6651daa5" x="419.101923" y="49.641895" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+    </g>
+   </g>
+   <g id="anm_pade_arc-legend_2">
+    <g id="anm_pade_arc-line2d_29">
+     <g>
+      <use xlink:href="#anm_pade_arc-m071ff7aee0" x="282.97365" y="28.5169" fill="#ffffff" stroke="#8e2a3f" stroke-width="0.65" />
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_29">
+     <g transform="translate(290.57365 31.3169) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-41" d="M 1683 1811  C 1542 1811 1498 1830 1517 1894  L 2176 3552  L 2214 3552  L 2816 1811  L 1683 1811  z M 992 506  L 1344 1434  C 1376 1517 1414 1542 1568 1542  L 2918 1542  L 3290 461  C 3360 237 3117 218 2816 198  C 2778 160 2778 26 2816 -13  C 3053 -6 3405 0 3654 0  C 3917 0 4160 -6 4384 -13  C 4422 26 4422 160 4384 198  C 4134 218 3917 237 3808 550  L 2490 4211  C 2394 4154 2221 4083 2138 4083  L 685 653  C 518 256 320 218 45 198  C 6 160 6 26 45 -13  C 211 -6 416 0 614 0  C 877 0 1197 -6 1434 -13  C 1472 26 1472 160 1434 198  C 1190 211 890 237 992 506  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-4c" d="M 954 0  L 2310 0  C 2490 0 3078 -13 3078 -13  C 3142 307 3206 723 3245 1056  C 3181 1082 3110 1094 3034 1088  C 2906 627 2669 250 1990 250  L 1587 250  C 1338 250 1222 371 1222 698  L 1222 3347  C 1222 3878 1331 3910 1779 3930  C 1818 3968 1818 4102 1779 4141  C 1491 4134 1190 4128 947 4128  C 710 4128 416 4134 122 4141  C 83 4102 83 3968 122 3930  C 570 3910 678 3878 678 3347  L 678 781  C 678 250 570 218 122 198  C 83 160 83 26 122 -13  C 371 -6 736 0 954 0  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-43" d="M 2285 -64  C 2906 -64 3475 230 3910 800  C 3878 858 3834 896 3763 896  C 3309 397 2874 198 2278 198  C 1414 198 819 1171 819 2106  C 819 2656 960 3117 1197 3405  C 1517 3795 1888 3974 2221 3974  C 3104 3974 3456 3450 3622 2899  C 3699 2874 3757 2893 3834 2931  C 3802 3264 3757 3571 3693 3923  C 3366 3955 3078 4211 2291 4211  C 1747 4211 1293 4013 915 3667  C 486 3277 237 2650 237 1984  C 237 870 909 -64 2285 -64  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-70" d="M 1120 2118  C 1286 2323 1574 2515 1766 2515  C 2176 2515 2528 2054 2528 1331  C 2528 806 2342 154 1626 154  C 1510 154 1286 186 1171 288  C 1037 403 1018 435 1018 672  L 1018 1837  C 1018 1971 1043 2022 1120 2118  z M 998 2355  C 986 2547 973 2707 947 2778  C 928 2803 922 2829 870 2829  C 691 2758 525 2701 83 2643  C 70 2605 83 2502 96 2464  C 442 2432 512 2400 512 2029  L 512 -704  C 512 -1235 442 -1267 51 -1286  C 13 -1325 13 -1459 51 -1498  C 275 -1491 512 -1485 768 -1485  C 1024 -1485 1331 -1491 1542 -1498  C 1581 -1459 1581 -1325 1542 -1286  C 1088 -1261 1018 -1235 1018 -704  L 1018 -13  C 1018 70 1037 58 1107 32  C 1261 -32 1459 -64 1664 -64  C 2022 -64 2342 45 2605 294  C 2906 589 3078 986 3078 1504  C 3078 2182 2598 2810 1946 2810  C 1645 2810 1318 2611 1069 2330  C 1030 2285 998 2291 998 2355  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-50" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-41" transform="translate(54.099991 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-4c" transform="translate(123.599976 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-43" transform="translate(176.399963 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(240.999954 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(265.999939 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-39" transform="translate(290.999924 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-34" transform="translate(337.499908 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(383.999893 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(408.999878 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-74" transform="translate(447.999863 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-65" transform="translate(479.599854 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-70" transform="translate(524.29985 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(576.199844 0)" />
+     </g>
+    </g>
+    <g id="anm_pade_arc-line2d_30">
+     <g>
+      <use xlink:href="#anm_pade_arc-m9a6651daa5" x="351.78865" y="28.5169" fill="#ffffff" stroke="#17365d" stroke-linejoin="miter" />
+     </g>
+    </g>
+    <g id="anm_pade_arc-text_30">
+     <g transform="translate(359.38865 31.3169) scale(0.08 -0.08)" fill="#1c1c1c">
+      <defs>
+       <path id="anm_pade_arc-LinLibertineO-4e" d="M 3558 3277  L 3558 1184  C 3558 1062 3558 992 3514 992  C 3488 992 3392 1107 3206 1344  L 1011 4128  L 147 4141  C 109 4102 109 3968 147 3930  C 422 3910 614 3686 653 3520  L 653 851  C 653 282 544 243 96 198  C 58 160 58 26 96 -13  C 371 -6 659 0 813 0  C 960 0 1254 -6 1523 -13  C 1562 26 1562 160 1523 198  C 1075 243 966 269 966 851  L 966 2810  C 966 3027 966 3123 1018 3123  C 1056 3123 1126 3053 1235 2912  L 3469 90  C 3539 -6 3622 -64 3725 -64  C 3814 -64 3872 13 3872 134  L 3872 3277  C 3872 3846 3981 3885 4429 3930  C 4467 3968 4467 4102 4429 4141  C 4166 4134 3859 4128 3712 4128  C 3571 4128 3283 4134 3002 4141  C 2963 4102 2963 3968 3002 3930  C 3450 3885 3558 3859 3558 3277  z " transform="scale(0.015625)" />
+       <path id="anm_pade_arc-LinLibertineO-4d" d="M 4237 742  C 4269 224 4250 218 3834 198  C 3795 160 3795 26 3834 -13  C 4070 -6 4326 0 4518 0  C 4710 0 4998 -6 5216 -13  C 5254 26 5254 160 5216 198  C 4781 218 4755 243 4723 774  L 4531 3469  C 4506 3814 4538 3904 4973 3930  C 5011 3968 5011 4102 4973 4141  L 4134 4128  L 2778 883  C 2752 819 2733 794 2720 794  C 2707 794 2688 826 2669 877  L 1357 4128  L 429 4141  C 390 4102 390 3968 429 3930  C 870 3904 909 3891 864 3411  L 602 774  C 570 390 493 230 128 198  C 90 160 90 26 128 -13  C 320 -6 525 0 678 0  C 832 0 1088 -6 1280 -13  C 1318 26 1318 160 1280 198  C 858 230 819 422 858 787  L 1101 3354  L 1114 3354  L 2438 32  C 2451 -19 2496 -64 2534 -64  C 2573 -64 2598 -19 2624 32  L 4064 3418  L 4077 3418  L 4237 742  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#anm_pade_arc-LinLibertineO-41" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-4e" transform="translate(69.499985 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-4d" transform="translate(139.399979 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(223.299973 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(248.299957 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-39" transform="translate(273.299942 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-20" transform="translate(319.799927 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-61" transform="translate(344.799911 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-72" transform="translate(390.499908 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-63" transform="translate(427.699905 0)" />
+      <use xlink:href="#anm_pade_arc-LinLibertineO-73" transform="translate(470.499893 0)" />
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="anm_pade_arc-p7fcc82de36">
+   <rect x="41.17" y="41.07" width="171.579464" height="148.06" />
+  </clipPath>
+  <clipPath id="anm_pade_arc-pe526957179">
+   <rect x="253.772043" y="41.07" width="171.579464" height="148.06" />
+  </clipPath>
+ </defs>
+</svg>

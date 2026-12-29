@@ -1,0 +1,86 @@
+{
+  "bedF32Error": {"value": 0.4999999975, "digits": 3},
+  "bedF32StateError": {"value": 1.0, "digits": 0},
+  "bemF32Error": {"value": 4.9999999446126456e-9, "digits": 10},
+  "bemF32StateError": {"value": 0.0, "digits": 0},
+  "bordered_table": {
+    "header": ["ε", "BED", "BEC", "BEM", "Direct"],
+    "digits": [0, 3, 3, 3, 3],
+    "rows": [
+      ["1", "0", "0", "0", "0"],
+      ["1e-1", "1.135e-07", "1.064e-08", "1.064e-08", "1.064e-08"],
+      ["1e-2", "4.745e-07", "4.633e-09", "4.633e-09", "4.633e-09"],
+      ["1e-3", "6.464e-06", "6.458e-09", "6.458e-09", "6.458e-09"],
+      ["1e-4", "8.296e-05", "8.298e-09", "8.298e-09", "8.298e-09"],
+      ["1e-5", "6.786e-04", "6.790e-09", "6.790e-09", "6.790e-09"],
+      ["1e-6", "6.596e-03", "6.639e-09", "6.639e-09", "6.639e-09"],
+      ["1e-7", "8.763e-02", "9.605e-09", "9.605e-09", "9.605e-09"],
+      ["1e-8", "5.000e-01", "5.000e-01", "5.000e-09", "5.000e-09"]
+    ]
+  },
+  "bratuAnmArcs": {"value": 12, "digits": 0},
+  "bratuAnmFactors": {"value": 14, "digits": 0},
+  "bratuExactLoad": {"value": 3.513830719125161, "digits": 15},
+  "bratuFactorRatio": {"value": 23.714285714285715, "digits": 2},
+  "bratuN64Load": {"value": 3.5133843732325194, "digits": 12},
+  "bratuPalcFactors": {"value": 332, "digits": 0},
+  "bratuPalcSteps": {"value": 121, "digits": 0},
+  "bratu_table": {
+    "header": ["N", "Load", "Centre", "Load error", "PALC", "ANM"],
+    "digits": [0, 9, 8, 3, 0, 0],
+    "rows": [
+      [16, 3.5066811167848786, 1.1855368157975017, "7.150e-03", 331, 13],
+      [32, 3.5120449324441494, 1.186516441395739, "1.786e-03", 331, 14],
+      [64, 3.5133843732325194, 1.1867607754945382, "4.463e-04", 332, 14],
+      [128, 3.5137191389491105, 1.1868218227736045, "1.116e-04", 332, 14]
+    ]
+  },
+  "isolaDiscoveredMax": {"value": 3, "digits": 0},
+  "isolaLeftParam": {"value": 0.5, "digits": 4},
+  "isolaPeakParam": {"value": 1.5, "digits": 4},
+  "padeEnd": {"value": 0.95, "digits": 2},
+  "padePole": {"value": 1.0, "digits": 2},
+  "padeRadius": {"value": 0.5000000000000001, "digits": 2},
+  "precision_table": {
+    "header": ["Arithmetic", "Residual", "Load error", "Iterations"],
+    "digits": [0, 3, 3, 0],
+    "rows": [
+      ["Float32", "8.522e-12", "0", 4],
+      ["Float64", "9.213e-23", "9.213e-23", 5],
+      ["Double64", "4.925e-45", "4.925e-45", 6],
+      ["BigFloat (256 bits)", "4.578e-89", "4.578e-89", 7]
+    ]
+  },
+  "scurveAnmArcs": {"value": 9, "digits": 0},
+  "scurveAnmFactors": {"value": 9, "digits": 0},
+  "scurvePalcFactors": {"value": 268, "digits": 0},
+  "scurvePalcSteps": {"value": 94, "digits": 0},
+  "solitaryCrestCD2013": {"value": 0.681965667360811, "digits": 10},
+  "solitaryCrestModes": {"value": 768, "digits": 0},
+  "solitaryCrestN96": {"value": 0.6762213887794217, "digits": 9},
+  "solitaryRatioErr": {"value": "2.780e-13", "digits": 0},
+  "stokesBernoulliModes": {"value": 96, "digits": 0},
+  "stokesBernoulliSpread": {"value": "2.753e-10", "digits": 0},
+  "stokesBernoulliSpreadM48": {"value": "7.793e-06", "digits": 0},
+  "stokesMaxRatioErr": {"value": "4.197e-14", "digits": 0},
+  "stokesSpeedAt010": {"value": 1.0505584787408242, "digits": 10},
+  "taylorEnd": {"value": 0.03433496875730228, "digits": 6},
+  "waves_table": {
+    "header": ["Wave", "Section", "Speed", "Quantity", "Value"],
+    "digits": [0, 0, 8, 0, 8],
+    "rows": [
+      ["Whitham", "Minimum speed", 0.7662314761997003, "Height", 0.6496896094384044],
+      ["Whitham", "Maximum V₂", 0.7664721511364619, "Height", 0.6713652315485124],
+      ["Zero mean", "Maximum speed", 0.976135440571793, "Height", 0.7026471142728175],
+      ["Stokes", "M = 48", 1.0505584787408242, "H/L", 0.09999999999999999],
+      ["Solitary", "N = 96", 1.274236297977903, "Crest", 0.6762213887794217],
+      ["Solitary", "N = 768", 1.274236297977903, "Crest", 0.681965667360811]
+    ]
+  },
+  "whithamCMin": {"value": 0.7662314761997003, "digits": 8},
+  "whithamCTildeMax": {"value": 0.976135440571793, "digits": 8},
+  "whithamHCTildeMax": {"value": 0.7026471142728175, "digits": 8},
+  "whithamHMin": {"value": 0.6496896094384044, "digits": 8},
+  "whithamHV2Max": {"value": 0.6713652315485124, "digits": 8},
+  "whithamRefinedResidual": {"value": "2.803e-04", "digits": 0}
+}

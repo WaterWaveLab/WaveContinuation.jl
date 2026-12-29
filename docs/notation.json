@@ -1,0 +1,24 @@
+{
+  "continuation": [
+    ["u", "State vector", "1"],
+    ["p", "Continuation parameter", "1"],
+    ["s", "Arclength in the chosen metric", "1"],
+    ["a", "Local tangent coordinate", "1"],
+    ["P", "Taylor order", "1"],
+    ["D", "Common Padé denominator", "1"],
+    ["ε", "Core pivot in the bordered example", "1"],
+    ["λ_c", "Critical Bratu load", "1"],
+    ["N", "Intervals or cosine modes", "1"],
+    ["H", "Crest to trough height", "1"],
+    ["L", "Wavelength", "1"],
+    ["c", "Wave speed", "1"],
+    ["B", "Integration constant", "1"],
+    ["V_2", "Squared norm divided by π", "1"],
+    ["E", "Wave energy", "1"],
+    ["I", "Wave impulse", "1"],
+    ["Γ", "Circulation term", "1"],
+    ["F", "Froude number", "1"],
+    ["L_c", "Conformal half length", "1"],
+    ["η", "Free surface elevation", "1"]
+  ]
+}
