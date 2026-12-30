@@ -210,8 +210,9 @@ end
         end
         function whitham_jac(w, c)
             φ = C * w
-            J = Diagonal(m_vec .- c) .+ (2 * α) .* (A_mat * (φ .* C))
-            return Matrix(J), -w
+            # Ordinary addition preserves the dense term on Julia 1.14.0-rc2.
+            J = Diagonal(m_vec .- c) + (2 * α) * (A_mat * (φ .* C))
+            return J, -w
         end
 
         # Step 1: check exact b = 0.15 small-wave benchmark from spec_anm_waves.md!
@@ -224,6 +225,8 @@ end
         w_b[2] = b0
         w_b[3] = b0^2 * v2
         c_b = m1 + α * (2 * v0 + v2) * b0^2
+        # For a linear plus quadratic residual, J(w) w = R(2w)/2 at fixed speed.
+        @test first(whitham_jac(w_b, c_b)) * w_b ≈ whitham_res(2w_b, c_b) / 2
         for _ in 1:10
             r = vcat(whitham_res(w_b, c_b), w_b[2] - b0)
             norm(r, Inf) < 1e-14 && break
@@ -280,12 +283,14 @@ end
 
         prob_kdv = ZeroProblem(
             (w, c) -> (1.0 - c .- κ2 ./ 6.0) .* w .+ 0.75 .* (A_mat * ((C * w) .^ 2));
-            jacobian = (w, c) -> (Matrix(Diagonal(1.0 - c .- κ2 ./ 6.0) .+ 1.5 .* (A_mat * ((C * w) .* C))), -w)
+            jacobian = (w, c) -> (Diagonal(1.0 - c .- κ2 ./ 6.0) + 1.5 * (A_mat * ((C * w) .* C)), -w)
         )
         c0 = 1.15
         A0 = 2 * (c0 - 1)
         β0 = sqrt(0.75 * A0)
         w0_kdv = A_mat * (A0 .* sech.(β0 .* x) .^ 2)
+        J_kdv, _ = evaluate_jacobian(prob_kdv, w0_kdv, c0)
+        @test J_kdv * w0_kdv ≈ evaluate_residual(prob_kdv, 2w0_kdv, c0) / 2
         br_kdv = continue_branch(prob_kdv, w0_kdv, c0,
                                  ANM(order = 12, tol = 1e-10, max_arcs = 8,
                                      direction = 1, parameter_bounds = (1.05, 1.55)))

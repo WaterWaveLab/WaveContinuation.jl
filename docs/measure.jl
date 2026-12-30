@@ -416,7 +416,7 @@ function whitham()
     m = [k==0 ? 1. : sqrt(tanh(k)/k) for k in 0:N-1]
     h = [isodd(k) ? 2. : 0. for k in 0:N-1]
     R(w,c) = (m .- c) .* w .+ α .* (P*(C*w).^2)
-    J(w,c) = (Matrix(Diagonal(m .- c) .+ 2α .* (P*((C*w) .* C))),-w)
+    J(w,c) = (Diagonal(m .- c) + 2α * (P*((C*w) .* C)),-w)
     prob = ZeroProblem(R;jacobian=J)
     prob = add_monitor(prob,:height,(w,c)->dot(h,w);derivative=(w,c)->(h,0.),
                        event=:boundary,levels=0.72)

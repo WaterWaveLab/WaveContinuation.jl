@@ -184,7 +184,7 @@ function measure_waves()
     m96 = [l == 0 ? 1.0 : sqrt(tanh(Float64(l)) / Float64(l)) for l in 0:95]
     h96 = [isodd(l) ? 2.0 : 0.0 for l in 0:95]
     w_res(w, c) = (m96 .- c) .* w .+ 0.75 .* (A96 * ((C96 * w) .^ 2))
-    w_jac(w, c) = (Matrix(Diagonal(m96 .- c) .+ 1.5 .* (A96 * ((C96 * w) .* C96))), -w)
+    w_jac(w, c) = (Diagonal(m96 .- c) + 1.5 * (A96 * ((C96 * w) .* C96)), -w)
     m1, m2 = m96[2], m96[3]
     v0, v2 = -0.75 / (2 * (1 - m1)), 0.75 / (m1 - m2)
     w0 = zeros(96); w0[1] = 0.15^2 * v0; w0[2] = 0.15; w0[3] = 0.15^2 * v2

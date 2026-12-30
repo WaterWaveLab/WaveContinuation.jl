@@ -54,8 +54,8 @@ wav_x96, wav_C96, wav_A96 = wav_cosine_ops(96)
 wav_m96 = [l == 0 ? 1.0 : sqrt(tanh(Float64(l)) / Float64(l)) for l in 0:95]
 wav_h96 = [isodd(l) ? 2.0 : 0.0 for l in 0:95]
 wav_w_res(w, c) = (wav_m96 .- c) .* w .+ 0.75 .* (wav_A96 * ((wav_C96 * w) .^ 2))
-wav_w_jac(w, c) = (Matrix(Diagonal(wav_m96 .- c) .+
-                          1.5 .* (wav_A96 * ((wav_C96 * w) .* wav_C96))), -w)
+wav_w_jac(w, c) = (Diagonal(wav_m96 .- c) +
+                   1.5 * (wav_A96 * ((wav_C96 * w) .* wav_C96)), -w)
 function wav_seed_whitham(b0::Float64)
     m1, m2 = wav_m96[2], wav_m96[3]
     v0, v2 = -0.75 / (2 * (1 - m1)), 0.75 / (2 * (m1 - m2))

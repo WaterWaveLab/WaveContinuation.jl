@@ -4,6 +4,15 @@
 
 All notable changes to `WaveContinuation.jl` are recorded in this file, following Semantic Versioning and Keep a Changelog conventions.
 
+## [0.1.2] - 2026-12-30
+
+### Fixed
+
+The wave tests, tutorial and measurement scripts now add the diagonal and
+dense parts of the Jacobian with ordinary matrix addition. This preserves
+the coupling between modes that a fused broadcast lost on Julia 1.14.0-rc2.
+Two checks compare Jacobian products with the corresponding residuals.
+
 ## [0.1.1] - 2026-12-30
 
 ### Added
