@@ -3,7 +3,7 @@
 name = "WaveContinuation"
 uuid = "0594c88b-798d-4a06-8836-c31d5322f5b1"
 authors = ["Dr. Denys Dutykh <contact@waterwavelab.org>"]
-version = "0.1.2"
+version = "0.1.3"
 license = "AGPL-3.0-only"
 
 [deps]

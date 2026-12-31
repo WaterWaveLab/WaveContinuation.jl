@@ -4,6 +4,14 @@
 
 All notable changes to `WaveContinuation.jl` are recorded in this file, following Semantic Versioning and Keep a Changelog conventions.
 
+## [0.1.3] - 2026-12-31
+
+### Changed
+
+Collect Linux stable test coverage via `Pkg.test(coverage = true)` with Codecov
+upload in GitHub Actions and prepare untagged registration for Julia's `General`
+registry.
+
 ## [0.1.2] - 2026-12-30
 
 ### Fixed
